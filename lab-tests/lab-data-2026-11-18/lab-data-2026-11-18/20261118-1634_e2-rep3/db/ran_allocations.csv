@@ -1,0 +1,3 @@
+id,intent_id,applied_at,reverted_at,sst,prb_allocated,supported_thp_mbps,prb_previous,status
+13,14,2026-11-18 19:23:04.456623+00,2026-11-18 19:25:44.129709+00,1,92,245.64,,reverted
+14,15,2026-11-18 19:30:52.291812+00,2026-11-18 19:33:31.398708+00,1,92,245.64,,reverted

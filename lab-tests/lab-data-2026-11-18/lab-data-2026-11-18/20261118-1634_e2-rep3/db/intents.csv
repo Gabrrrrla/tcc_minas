@@ -1,0 +1,2 @@
+id,received_at,raw_text,sst,target_thp_mbps,window_start,window_end,status
+15,2026-11-18 19:26:57.235254+00,Guarantee 243 Mbps on the eMBB slice (SST=1) from 16:30 to 16:33 today (2026-11-18).,1,243,2026-11-18 19:30:00+00,2026-11-18 19:33:00+00,reverted

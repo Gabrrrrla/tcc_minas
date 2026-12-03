@@ -1,0 +1,2 @@
+id,intent_id,applied_at,reverted_at,sst,enforced_thp_mbps,qos_5qi,gbr_dl_mbps,mbr_dl_mbps,status
+7,13,2026-11-18 19:14:05.171452+00,2026-11-18 19:17:05.821075+00,1,243,1,243,243,reverted
