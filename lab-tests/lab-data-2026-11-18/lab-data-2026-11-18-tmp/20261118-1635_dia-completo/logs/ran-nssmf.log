@@ -1,0 +1,519 @@
+[ran-nssmf] MCP server on :8002/mcp   model=qwen2.5:7b @ http://10.11.0.1:11434
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+[11/18/26 18:59:03] INFO     StreamableHTTP       streamable_http_manager.py:164
+                             session manager                                    
+                             started                                            
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8002 (Press CTRL+C to quit)
+[11/18/26 19:10:51] INFO     Created new          streamable_http_manager.py:330
+                             transport with                                     
+                             session ID:                                        
+                             1cd4627e831d43c99865                               
+                             2d80885a2610                                       
+INFO:     10.11.0.55:37114 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:37126 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     10.11.0.55:37130 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:37146 - "POST /mcp HTTP/1.1" 200 OK
+                    INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Terminating session:         streamable_http.py:831
+                             1cd4627e831d43c998652d80885a                       
+                             2610                                               
+INFO:     10.11.0.55:37162 - "DELETE /mcp HTTP/1.1" 200 OK
+                    ERROR    Error in standalone SSE      streamable_http.py:775
+                             writer                                             
+                             ╭─ Traceback (most recent ─╮                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/mcp/serv │                       
+                             │ er/streamable_http.py:76 │                       
+                             │ 5 in                     │                       
+                             │ standalone_sse_writer    │                       
+                             │                          │                       
+                             │    762 │   │   │   │     │                       
+                             │    763 │   │   │   │   a │                       
+                             │    764 │   │   │   │   │ │                       
+                             │ ❱  765 │   │   │   │   │ │                       
+                             │    766 │   │   │   │   │ │                       
+                             │    767 │   │   │   │   │ │                       
+                             │    768 │   │   │   │   │ │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/ab │                       
+                             │ c/_streams.py:37 in      │                       
+                             │ __anext__                │                       
+                             │                          │                       
+                             │    34 │                  │                       
+                             │    35 │   async def __an │                       
+                             │    36 │   │   try:       │                       
+                             │ ❱  37 │   │   │   return │                       
+                             │    38 │   │   except End │                       
+                             │    39 │   │   │   raise  │                       
+                             │    40                    │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/st │                       
+                             │ reams/memory.py:141 in   │                       
+                             │ receive                  │                       
+                             │                          │                       
+                             │   138 │   │   │   │   re │                       
+                             │   139 │   │   │   except │                       
+                             │   140 │   │   │   │   if │                       
+                             │ ❱ 141 │   │   │   │   │  │                       
+                             │   142 │   │   │   │   el │                       
+                             │   143 │   │   │   │   │  │                       
+                             │   144                    │                       
+                             ╰──────────────────────────╯                       
+                             ClosedResourceError                                
+[11/18/26 19:14:10] INFO     Created new          streamable_http_manager.py:330
+                             transport with                                     
+                             session ID:                                        
+                             4dbf4336a73d427ea97b                               
+                             867bf001b304                                       
+INFO:     10.11.0.55:38292 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:38298 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     10.11.0.55:38300 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:38312 - "POST /mcp HTTP/1.1" 200 OK
+[ran-nssmf] directive received (mcp): {"intent_id": 13, "action": "apply_resources", "sst": 1, "target_thp_mbps": 243.0}
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[ran-nssmf] tool_use  → estimate_capacity({"sst": 1, "target_thp_mbps": 243})
+[ran-nssmf] tool_result ← {"sst": 1, "target_thp_mbps": 243, "prb_needed": 92, "prb_available": 273, "prb_reserved_other_slices": 0, "prb_total": 273, "feasible": true, "shortfall_mbps": 0.0, "model": "static"}
+[ran-nssmf] tool_use  → allocate_prb({"intent_id": 13, "sst": 1, "target_thp_mbps": 243})
+[ran-nssmf] allocate_prb sst=1 prb=92 status=applied
+[enforcement] ran reservations={1: 92, 2: None} -> {'changed': True, 'ratios': {'1': {'max_prb_policy_ratio': 100, 'min_prb_policy_ratio': 34}, '2': {'max_prb_policy_ratio': 100, 'min_prb_policy_ratio': 0}}, 'restart_s': 35.06, 'enforcement_latency_s': 35.077}
+[ran-nssmf] tool_result ← {"status": "applied", "targets": ["srsran-gnb"], "sst": 1, "prb_allocated": 92, "supported_thp_mbps": 245.64, "shortfall_mbps": 0.0, "previous": {"sst": 1, "prb": null, "source": "no-reservation"}, "enforcement": {"mode": "real", "target": "srsran-gnb", "changed": true, "ratios": {"1": {"max_prb_policy_ratio": 100, "min_prb_policy_ratio": 34}, "2": {"max_prb_policy_ratio": 100, "min_prb_policy_ratio": 0}}, "restart_s": 35.06, "enforcement_latency_s": 35.077}}
+[ran-nssmf] tool_use  → get_ran_kpis({"sst": 1})
+[ran-nssmf] tool_result ← {"sst": 1, "kpis": {"ues": 1, "rsrp_dbm": null, "sinr_db": null, "mcs_dl": null, "prb_used_dl": 0, "thp_dl_mbps": 2098.831, "thp_ul_mbps": 0.0}}
+[ran-nssmf] tool_use  → get_slice_load({"sst": 1})
+[ran-nssmf] tool_result ← {"sst": 1, "load_index": 1049.416, "ues_ativos": 1, "ues_total": 2, "prb_used_dl": 0, "sinr_avg_db": null, "thp_dl_mbps": 2098.831, "source": "computed"}
+[ran-nssmf] done: Based on the provided telemetry and the resources allocated, here is the SLA compliance status:
+
+- **SLA Status:** applied
+- **PRBs Allocated:** 92
+- **Supported Throughput (Mbps):** 245.64
+- **Target Throughput (Mbps):** 243.0
+- **RSRP:** N/A (not available)
+- **SINR:** N/A (not available)
+- **MCS:** N/A (not available)
+- **Downlink PRB Usage:** 0
+- **Downlink Throughput:** 2098.831 Mbps
+
+The radio resources have been allocated to meet the target throughput of 243 Mbps for the eMBB slice (SST=1). The allocated throughput (245.64 Mbps) exceeds the target, and the slice is currently supporting 2098.831 Mbps, which is significantly higher than the required 243 Mbps.
+
+Given this, the SLA is being met and the SLA compliance state is **applied**.
+INFO:     10.11.0.55:56456 - "POST /mcp HTTP/1.1" 200 OK
+[11/18/26 19:14:50] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Terminating session:         streamable_http.py:831
+                             4dbf4336a73d427ea97b867bf001                       
+                             b304                                               
+INFO:     10.11.0.55:56464 - "DELETE /mcp HTTP/1.1" 200 OK
+                    ERROR    Error in standalone SSE      streamable_http.py:775
+                             writer                                             
+                             ╭─ Traceback (most recent ─╮                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/mcp/serv │                       
+                             │ er/streamable_http.py:76 │                       
+                             │ 5 in                     │                       
+                             │ standalone_sse_writer    │                       
+                             │                          │                       
+                             │    762 │   │   │   │     │                       
+                             │    763 │   │   │   │   a │                       
+                             │    764 │   │   │   │   │ │                       
+                             │ ❱  765 │   │   │   │   │ │                       
+                             │    766 │   │   │   │   │ │                       
+                             │    767 │   │   │   │   │ │                       
+                             │    768 │   │   │   │   │ │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/ab │                       
+                             │ c/_streams.py:37 in      │                       
+                             │ __anext__                │                       
+                             │                          │                       
+                             │    34 │                  │                       
+                             │    35 │   async def __an │                       
+                             │    36 │   │   try:       │                       
+                             │ ❱  37 │   │   │   return │                       
+                             │    38 │   │   except End │                       
+                             │    39 │   │   │   raise  │                       
+                             │    40                    │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/st │                       
+                             │ reams/memory.py:141 in   │                       
+                             │ receive                  │                       
+                             │                          │                       
+                             │   138 │   │   │   │   re │                       
+                             │   139 │   │   │   except │                       
+                             │   140 │   │   │   │   if │                       
+                             │ ❱ 141 │   │   │   │   │  │                       
+                             │   142 │   │   │   │   el │                       
+                             │   143 │   │   │   │   │  │                       
+                             │   144                    │                       
+                             ╰──────────────────────────╯                       
+                             ClosedResourceError                                
+[11/18/26 19:17:05] INFO     Created new          streamable_http_manager.py:330
+                             transport with                                     
+                             session ID:                                        
+                             a3562ce7169b4283b2c6                               
+                             a3901594e08d                                       
+INFO:     10.11.0.55:42212 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:42226 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     10.11.0.55:42232 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:42240 - "POST /mcp HTTP/1.1" 200 OK
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[ran-nssmf] revert_resources (deterministic) intent=13 sst=1
+[enforcement] ran reservations={1: None, 2: None} -> {'changed': True, 'ratios': {'1': {'max_prb_policy_ratio': 100, 'min_prb_policy_ratio': 0}, '2': {'max_prb_policy_ratio': 100, 'min_prb_policy_ratio': 0}}, 'restart_s': 37.31, 'enforcement_latency_s': 37.317}
+[ran-nssmf] revert_prb intent=13 sst=1 released=[92] now=None
+INFO:     10.11.0.55:45734 - "POST /mcp HTTP/1.1" 200 OK
+[11/18/26 19:17:43] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Terminating session:         streamable_http.py:831
+                             a3562ce7169b4283b2c6a3901594                       
+                             e08d                                               
+INFO:     10.11.0.55:45748 - "DELETE /mcp HTTP/1.1" 200 OK
+                    ERROR    Error in standalone SSE      streamable_http.py:775
+                             writer                                             
+                             ╭─ Traceback (most recent ─╮                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/mcp/serv │                       
+                             │ er/streamable_http.py:76 │                       
+                             │ 5 in                     │                       
+                             │ standalone_sse_writer    │                       
+                             │                          │                       
+                             │    762 │   │   │   │     │                       
+                             │    763 │   │   │   │   a │                       
+                             │    764 │   │   │   │   │ │                       
+                             │ ❱  765 │   │   │   │   │ │                       
+                             │    766 │   │   │   │   │ │                       
+                             │    767 │   │   │   │   │ │                       
+                             │    768 │   │   │   │   │ │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/ab │                       
+                             │ c/_streams.py:37 in      │                       
+                             │ __anext__                │                       
+                             │                          │                       
+                             │    34 │                  │                       
+                             │    35 │   async def __an │                       
+                             │    36 │   │   try:       │                       
+                             │ ❱  37 │   │   │   return │                       
+                             │    38 │   │   except End │                       
+                             │    39 │   │   │   raise  │                       
+                             │    40                    │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/st │                       
+                             │ reams/memory.py:141 in   │                       
+                             │ receive                  │                       
+                             │                          │                       
+                             │   138 │   │   │   │   re │                       
+                             │   139 │   │   │   except │                       
+                             │   140 │   │   │   │   if │                       
+                             │ ❱ 141 │   │   │   │   │  │                       
+                             │   142 │   │   │   │   el │                       
+                             │   143 │   │   │   │   │  │                       
+                             │   144                    │                       
+                             ╰──────────────────────────╯                       
+                             ClosedResourceError                                
+[11/18/26 19:22:32] INFO     Created new          streamable_http_manager.py:330
+                             transport with                                     
+                             session ID:                                        
+                             efe3d203dc9b47d5ad7e                               
+                             a5f1fe8c938b                                       
+INFO:     10.11.0.55:60200 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:60202 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     10.11.0.55:60208 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:60224 - "POST /mcp HTTP/1.1" 200 OK
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[ran-nssmf] directive received (mcp): {"intent_id": 14, "action": "apply_resources", "sst": 1, "target_thp_mbps": 243.0}
+[ran-nssmf] tool_use  → estimate_capacity({"intent_id": 14, "sst": 1, "target_thp_mbps": 243})
+[ran-nssmf] tool_result ← {"sst": 1, "target_thp_mbps": 243, "prb_needed": 92, "prb_available": 273, "prb_reserved_other_slices": 0, "prb_total": 273, "feasible": true, "shortfall_mbps": 0.0, "model": "static"}
+[ran-nssmf] tool_use  → allocate_prb({"intent_id": 14, "sst": 1, "target_thp_mbps": 243})
+[ran-nssmf] allocate_prb sst=1 prb=92 status=applied
+[enforcement] ran reservations={1: 92, 2: None} -> {'changed': True, 'ratios': {'1': {'max_prb_policy_ratio': 100, 'min_prb_policy_ratio': 34}, '2': {'max_prb_policy_ratio': 100, 'min_prb_policy_ratio': 0}}, 'restart_s': 30.06, 'enforcement_latency_s': 30.077}
+[ran-nssmf] tool_result ← {"status": "applied", "targets": ["srsran-gnb"], "sst": 1, "prb_allocated": 92, "supported_thp_mbps": 245.64, "shortfall_mbps": 0.0, "previous": {"sst": 1, "prb": null, "source": "no-reservation"}, "enforcement": {"mode": "real", "target": "srsran-gnb", "changed": true, "ratios": {"1": {"max_prb_policy_ratio": 100, "min_prb_policy_ratio": 34}, "2": {"max_prb_policy_ratio": 100, "min_prb_policy_ratio": 0}}, "restart_s": 30.06, "enforcement_latency_s": 30.077}}
+[ran-nssmf] tool_use  → get_ran_kpis({"sst": 1})
+[ran-nssmf] tool_result ← {"sst": 1, "kpis": {"ues": 1, "rsrp_dbm": null, "sinr_db": null, "mcs_dl": null, "prb_used_dl": 0, "thp_dl_mbps": 1814.891, "thp_ul_mbps": 0.003}}
+[ran-nssmf] tool_use  → get_slice_load({"sst": 1})
+[ran-nssmf] tool_result ← {"sst": 1, "load_index": 907.446, "ues_ativos": 1, "ues_total": 2, "prb_used_dl": 0, "sinr_avg_db": null, "thp_dl_mbps": 1814.891, "source": "computed"}
+[ran-nssmf] done: Based on the provided data, the SLA compliance state for the eMBB slice (SST=1) is as follows:
+
+- **PRBs Allocated**: 92 out of 273 available PRBs.
+- **Supported Throughput**: 245.64 Mbps (target was 243 Mbps).
+- **Load Index**: 907.446, which is significantly higher than the typical load threshold for SLA compliance.
+- **Throughput**: 1814.891 Mbps downlink, which is well above the target.
+
+Given the load index and the current throughput, the SLA for the eMBB slice appears to be **degraded** due to the high load index, even though the throughput target has been met.
+
+**SLA Status**: **degraded** - PRBs: 92, Targeted Throughput: 245.64 Mbps, Load Index: 907.446.
+INFO:     10.11.0.55:60256 - "POST /mcp HTTP/1.1" 200 OK
+[11/18/26 19:23:07] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Terminating session:         streamable_http.py:831
+                             efe3d203dc9b47d5ad7ea5f1fe8c                       
+                             938b                                               
+INFO:     10.11.0.55:60268 - "DELETE /mcp HTTP/1.1" 200 OK
+                    ERROR    Error in standalone SSE      streamable_http.py:775
+                             writer                                             
+                             ╭─ Traceback (most recent ─╮                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/mcp/serv │                       
+                             │ er/streamable_http.py:76 │                       
+                             │ 5 in                     │                       
+                             │ standalone_sse_writer    │                       
+                             │                          │                       
+                             │    762 │   │   │   │     │                       
+                             │    763 │   │   │   │   a │                       
+                             │    764 │   │   │   │   │ │                       
+                             │ ❱  765 │   │   │   │   │ │                       
+                             │    766 │   │   │   │   │ │                       
+                             │    767 │   │   │   │   │ │                       
+                             │    768 │   │   │   │   │ │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/ab │                       
+                             │ c/_streams.py:37 in      │                       
+                             │ __anext__                │                       
+                             │                          │                       
+                             │    34 │                  │                       
+                             │    35 │   async def __an │                       
+                             │    36 │   │   try:       │                       
+                             │ ❱  37 │   │   │   return │                       
+                             │    38 │   │   except End │                       
+                             │    39 │   │   │   raise  │                       
+                             │    40                    │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/st │                       
+                             │ reams/memory.py:141 in   │                       
+                             │ receive                  │                       
+                             │                          │                       
+                             │   138 │   │   │   │   re │                       
+                             │   139 │   │   │   except │                       
+                             │   140 │   │   │   │   if │                       
+                             │ ❱ 141 │   │   │   │   │  │                       
+                             │   142 │   │   │   │   el │                       
+                             │   143 │   │   │   │   │  │                       
+                             │   144                    │                       
+                             ╰──────────────────────────╯                       
+                             ClosedResourceError                                
+[11/18/26 19:25:07] INFO     Created new          streamable_http_manager.py:330
+                             transport with                                     
+                             session ID:                                        
+                             34a353119d7e407b87c5                               
+                             ef50f50aec55                                       
+INFO:     10.11.0.55:44574 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:44588 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:44594 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     10.11.0.55:44600 - "POST /mcp HTTP/1.1" 200 OK
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[ran-nssmf] revert_resources (deterministic) intent=14 sst=1
+[enforcement] ran reservations={1: None, 2: None} -> {'changed': True, 'ratios': {'1': {'max_prb_policy_ratio': 100, 'min_prb_policy_ratio': 0}, '2': {'max_prb_policy_ratio': 100, 'min_prb_policy_ratio': 0}}, 'restart_s': 36.31, 'enforcement_latency_s': 36.317}
+[ran-nssmf] revert_prb intent=14 sst=1 released=[92] now=None
+INFO:     10.11.0.55:38808 - "POST /mcp HTTP/1.1" 200 OK
+[11/18/26 19:25:44] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Terminating session:         streamable_http.py:831
+                             34a353119d7e407b87c5ef50f50a                       
+                             ec55                                               
+INFO:     10.11.0.55:38820 - "DELETE /mcp HTTP/1.1" 200 OK
+                    ERROR    Error in standalone SSE      streamable_http.py:775
+                             writer                                             
+                             ╭─ Traceback (most recent ─╮                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/mcp/serv │                       
+                             │ er/streamable_http.py:76 │                       
+                             │ 5 in                     │                       
+                             │ standalone_sse_writer    │                       
+                             │                          │                       
+                             │    762 │   │   │   │     │                       
+                             │    763 │   │   │   │   a │                       
+                             │    764 │   │   │   │   │ │                       
+                             │ ❱  765 │   │   │   │   │ │                       
+                             │    766 │   │   │   │   │ │                       
+                             │    767 │   │   │   │   │ │                       
+                             │    768 │   │   │   │   │ │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/ab │                       
+                             │ c/_streams.py:37 in      │                       
+                             │ __anext__                │                       
+                             │                          │                       
+                             │    34 │                  │                       
+                             │    35 │   async def __an │                       
+                             │    36 │   │   try:       │                       
+                             │ ❱  37 │   │   │   return │                       
+                             │    38 │   │   except End │                       
+                             │    39 │   │   │   raise  │                       
+                             │    40                    │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/st │                       
+                             │ reams/memory.py:141 in   │                       
+                             │ receive                  │                       
+                             │                          │                       
+                             │   138 │   │   │   │   re │                       
+                             │   139 │   │   │   except │                       
+                             │   140 │   │   │   │   if │                       
+                             │ ❱ 141 │   │   │   │   │  │                       
+                             │   142 │   │   │   │   el │                       
+                             │   143 │   │   │   │   │  │                       
+                             │   144                    │                       
+                             ╰──────────────────────────╯                       
+                             ClosedResourceError                                
+INFO:     10.11.0.55:54850 - "POST /mcp HTTP/1.1" 200 OK
+[11/18/26 19:30:21] INFO     Created new          streamable_http_manager.py:330
+                             transport with                                     
+                             session ID:                                        
+                             23610ab21ed24bd7be31                               
+                             71a12788fc4e                                       
+INFO:     10.11.0.55:54864 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     10.11.0.55:54862 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:54868 - "POST /mcp HTTP/1.1" 200 OK
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[ran-nssmf] directive received (mcp): {"intent_id": 15, "action": "apply_resources", "sst": 1, "target_thp_mbps": 243.0}
+[ran-nssmf] tool_use  → estimate_capacity({"sst": 1, "target_thp_mbps": 243, "intent_id": 15})
+[ran-nssmf] tool_result ← {"sst": 1, "target_thp_mbps": 243, "prb_needed": 92, "prb_available": 273, "prb_reserved_other_slices": 0, "prb_total": 273, "feasible": true, "shortfall_mbps": 0.0, "model": "static"}
+[ran-nssmf] tool_use  → allocate_prb({"intent_id": 15, "sst": 1, "target_thp_mbps": 243})
+[ran-nssmf] allocate_prb sst=1 prb=92 status=applied
+[enforcement] ran reservations={1: 92, 2: None} -> {'changed': True, 'ratios': {'1': {'max_prb_policy_ratio': 100, 'min_prb_policy_ratio': 34}, '2': {'max_prb_policy_ratio': 100, 'min_prb_policy_ratio': 0}}, 'restart_s': 29.07, 'enforcement_latency_s': 29.077}
+[ran-nssmf] tool_result ← {"status": "applied", "targets": ["srsran-gnb"], "sst": 1, "prb_allocated": 92, "supported_thp_mbps": 245.64, "shortfall_mbps": 0.0, "previous": {"sst": 1, "prb": null, "source": "no-reservation"}, "enforcement": {"mode": "real", "target": "srsran-gnb", "changed": true, "ratios": {"1": {"max_prb_policy_ratio": 100, "min_prb_policy_ratio": 34}, "2": {"max_prb_policy_ratio": 100, "min_prb_policy_ratio": 0}}, "restart_s": 29.07, "enforcement_latency_s": 29.077}}
+[ran-nssmf] tool_use  → get_ran_kpis({"sst": 1})
+[ran-nssmf] tool_result ← {"sst": 1, "kpis": {"ues": 1, "rsrp_dbm": null, "sinr_db": null, "mcs_dl": null, "prb_used_dl": 0, "thp_dl_mbps": 2119.002, "thp_ul_mbps": 0.0}}
+[ran-nssmf] tool_use  → get_slice_load({"sst": 1})
+[ran-nssmf] tool_result ← {"sst": 1, "load_index": 1059.501, "ues_ativos": 1, "ues_total": 2, "prb_used_dl": 0, "sinr_avg_db": null, "thp_dl_mbps": 2119.002, "source": "computed"}
+[ran-nssmf] done: Based on the provided KPIs and load index, we can summarize the SLA compliance:
+
+- **PRBs Allocated:** 92 out of 273 available PRBs.
+- **Supported Throughput:** 245.64 Mbps.
+- **Target Throughput:** 243.0 Mbps.
+- **Thruput DL (Downlink):** 2119.002 Mbps (exceeds the target).
+- **Load Index:** 1059.501 (indicating a high load).
+
+The SLA is **applied** as the throughput target of 243 Mbps has been met, and there is an excess of 2119 Mbps. The load index is high, but it does not indicate a direct violation of the SLA for this case.
+
+**Final SLA Status:** **applied**. The throughput target is met, and there is no shortfall in Mbps.
+
+The SLA compliance state can be reported back to the Orchestrator as: **applied**, with the key numbers being PRBs allocated (92), supported throughput (245.64 Mbps), and target throughput (243 Mbps).
+INFO:     10.11.0.55:49412 - "POST /mcp HTTP/1.1" 200 OK
+[11/18/26 19:30:56] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+INFO:     10.11.0.55:49422 - "DELETE /mcp HTTP/1.1" 200 OK
+                    INFO     Terminating session:         streamable_http.py:831
+                             23610ab21ed24bd7be3171a12788                       
+                             fc4e                                               
+                    ERROR    Error in standalone SSE      streamable_http.py:775
+                             writer                                             
+                             ╭─ Traceback (most recent ─╮                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/mcp/serv │                       
+                             │ er/streamable_http.py:76 │                       
+                             │ 5 in                     │                       
+                             │ standalone_sse_writer    │                       
+                             │                          │                       
+                             │    762 │   │   │   │     │                       
+                             │    763 │   │   │   │   a │                       
+                             │    764 │   │   │   │   │ │                       
+                             │ ❱  765 │   │   │   │   │ │                       
+                             │    766 │   │   │   │   │ │                       
+                             │    767 │   │   │   │   │ │                       
+                             │    768 │   │   │   │   │ │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/ab │                       
+                             │ c/_streams.py:37 in      │                       
+                             │ __anext__                │                       
+                             │                          │                       
+                             │    34 │                  │                       
+                             │    35 │   async def __an │                       
+                             │    36 │   │   try:       │                       
+                             │ ❱  37 │   │   │   return │                       
+                             │    38 │   │   except End │                       
+                             │    39 │   │   │   raise  │                       
+                             │    40                    │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/st │                       
+                             │ reams/memory.py:141 in   │                       
+                             │ receive                  │                       
+                             │                          │                       
+                             │   138 │   │   │   │   re │                       
+                             │   139 │   │   │   except │                       
+                             │   140 │   │   │   │   if │                       
+                             │ ❱ 141 │   │   │   │   │  │                       
+                             │   142 │   │   │   │   el │                       
+                             │   143 │   │   │   │   │  │                       
+                             │   144                    │                       
+                             ╰──────────────────────────╯                       
+                             ClosedResourceError                                
+[11/18/26 19:33:11] INFO     Created new          streamable_http_manager.py:330
+                             transport with                                     
+                             session ID:                                        
+                             3c9aca8ee14b4aa69653                               
+                             bb67e945a1f2                                       
+INFO:     10.11.0.55:39268 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:39294 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     10.11.0.55:39282 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     10.11.0.55:39298 - "POST /mcp HTTP/1.1" 200 OK
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[ran-nssmf] revert_resources (deterministic) intent=15 sst=1
+[enforcement] ran reservations={1: None, 2: None} -> {'changed': True, 'ratios': {'1': {'max_prb_policy_ratio': 100, 'min_prb_policy_ratio': 0}, '2': {'max_prb_policy_ratio': 100, 'min_prb_policy_ratio': 0}}, 'restart_s': 20.3, 'enforcement_latency_s': 20.309}
+[ran-nssmf] revert_prb intent=15 sst=1 released=[92] now=None
+INFO:     10.11.0.55:34708 - "POST /mcp HTTP/1.1" 200 OK
+[11/18/26 19:33:31] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Terminating session:         streamable_http.py:831
+                             3c9aca8ee14b4aa69653bb67e945                       
+                             a1f2                                               
+INFO:     10.11.0.55:34718 - "DELETE /mcp HTTP/1.1" 200 OK
+                    ERROR    Error in standalone SSE      streamable_http.py:775
+                             writer                                             
+                             ╭─ Traceback (most recent ─╮                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/mcp/serv │                       
+                             │ er/streamable_http.py:76 │                       
+                             │ 5 in                     │                       
+                             │ standalone_sse_writer    │                       
+                             │                          │                       
+                             │    762 │   │   │   │     │                       
+                             │    763 │   │   │   │   a │                       
+                             │    764 │   │   │   │   │ │                       
+                             │ ❱  765 │   │   │   │   │ │                       
+                             │    766 │   │   │   │   │ │                       
+                             │    767 │   │   │   │   │ │                       
+                             │    768 │   │   │   │   │ │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/ab │                       
+                             │ c/_streams.py:37 in      │                       
+                             │ __anext__                │                       
+                             │                          │                       
+                             │    34 │                  │                       
+                             │    35 │   async def __an │                       
+                             │    36 │   │   try:       │                       
+                             │ ❱  37 │   │   │   return │                       
+                             │    38 │   │   except End │                       
+                             │    39 │   │   │   raise  │                       
+                             │    40                    │                       
+                             │                          │                       
+                             │ /usr/local/lib/python3.1 │                       
+                             │ 1/site-packages/anyio/st │                       
+                             │ reams/memory.py:141 in   │                       
+                             │ receive                  │                       
+                             │                          │                       
+                             │   138 │   │   │   │   re │                       
+                             │   139 │   │   │   except │                       
+                             │   140 │   │   │   │   if │                       
+                             │ ❱ 141 │   │   │   │   │  │                       
+                             │   142 │   │   │   │   el │                       
+                             │   143 │   │   │   │   │  │                       
+                             │   144                    │                       
+                             ╰──────────────────────────╯                       
+                             ClosedResourceError                                

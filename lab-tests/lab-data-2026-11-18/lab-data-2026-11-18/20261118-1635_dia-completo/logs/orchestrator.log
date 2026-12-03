@@ -1,0 +1,50 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3770.05it/s]
+[scheduler] window scheduler started, polling every 15s
+[sla-monitor] started: every 30s, violation after 3 consecutive non-compliant samples[orchestrator] listening on :8000  model=qwen2.5:7b @ http://10.11.0.1:11434
+
+ * Serving Flask app 'main'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://10.11.0.55:8000
+[33mPress CTRL+C to quit[0m
+[orchestrator] intent received: Guarantee 243 Mbps on the eMBB slice (SST=1) from 16:14 to 16:17 today (2026-11-18).
+[orchestrator] model: qwen2.5:7b @ http://10.11.0.1:11434
+[orchestrator] RAG retrieved 3 chunks: ['ran-slice-qos-mapping', 'sst-standard-values', 'ran-capacity-estimation']
+[orchestrator] MCP tools from http://cn-nssmf:8001: ['cn_nssmf_apply_qos', 'cn_nssmf_revert_qos', 'cn_nssmf_query_nwdaf', 'cn_nssmf_check_sla']
+[orchestrator] MCP tools from http://ran-nssmf:8002: ['ran_nssmf_apply_resources', 'ran_nssmf_revert_resources', 'ran_nssmf_check_sla']
+[orchestrator] tool_use  → record_intent({"raw_text": "Guarantee 243 Mbps on the eMBB slice (SST=1) from 16:14 to 16:17 today (2026-11-18)", "sst": 1, "target_thp_mbps": 243, "window_start": "2026-11-18T16:14:00-03:00", "window_end": "2026-11-18T16:17:00-03:00"})
+[orchestrator] tool_result ← {"intent_id": 13, "status": "scheduled", "activates_at": "2026-11-18T16:14:00-03:00", "note": "Scheduled: do NOT call cn_nssmf_*/ran_nssmf_* for this intent now and do not call update_intent_status \u2014 the scheduler applies it at window_start and reverts it at window_end. Tell the operator it is scheduled and stop."}
+[orchestrator] done: The intent to guarantee 243 Mbps on the eMBB slice (SST=1) from 16:14 to 16:17 today (2026-11-18) has been scheduled. The scheduler will apply the changes at 16:14 and revert them at 16:17. No action is required now, and I will not call the domain agents or update the intent status. Please expect the changes to take effect shortly.
+10.11.0.1 - - [18/Nov/2026 19:11:00] "POST /intent HTTP/1.1" 200 -
+[scheduler] window opened for intent 13 (sst=1) — activating
+[scheduler] intent 13 activation: cn=applied ran=applied
+[scheduler] window expired for intent 13 (sst=1) — reverting
+[scheduler] http://cn-nssmf:8001 revert_qos intent=13 -> reverted
+[scheduler] http://ran-nssmf:8002 revert_resources intent=13 -> reverted
+[orchestrator] intent received: Guarantee 243 Mbps on the eMBB slice (SST=1) from 16:22 to 16:25 today (2026-11-18).
+[orchestrator] model: qwen2.5:7b @ http://10.11.0.1:11434
+[orchestrator] RAG retrieved 3 chunks: ['ran-slice-qos-mapping', 'sst-standard-values', 'ran-capacity-estimation']
+[orchestrator] tool_use  → record_intent({"window_end": "2026-11-18T16:25:00-03:00", "raw_text": "Guarantee 243 Mbps on the eMBB slice (SST=1) from 16:22 to 16:25 today", "sst": 1, "target_thp_mbps": 243, "window_start": "2026-11-18T16:22:00-03:00"})
+[orchestrator] tool_result ← {"intent_id": 14, "status": "scheduled", "activates_at": "2026-11-18T16:22:00-03:00", "note": "Scheduled: do NOT call cn_nssmf_*/ran_nssmf_* for this intent now and do not call update_intent_status \u2014 the scheduler applies it at window_start and reverts it at window_end. Tell the operator it is scheduled and stop."}
+[orchestrator] done: The intent to guarantee 243 Mbps on the eMBB slice (SST=1) from 16:22 to 16:25 today has been scheduled. The scheduler will apply the changes at 16:22 and revert them at 16:25. No further action is required now.
+10.11.0.1 - - [18/Nov/2026 19:18:57] "POST /intent HTTP/1.1" 200 -
+[scheduler] window opened for intent 14 (sst=1) — activating
+[scheduler] intent 14 activation: cn=applied ran=applied
+[scheduler] window expired for intent 14 (sst=1) — reverting
+[scheduler] http://cn-nssmf:8001 revert_qos intent=14 -> reverted
+[scheduler] http://ran-nssmf:8002 revert_resources intent=14 -> reverted
+[orchestrator] intent received: Guarantee 243 Mbps on the eMBB slice (SST=1) from 16:30 to 16:33 today (2026-11-18).
+[orchestrator] model: qwen2.5:7b @ http://10.11.0.1:11434
+[orchestrator] RAG retrieved 3 chunks: ['ran-slice-qos-mapping', 'sst-standard-values', 'ran-capacity-estimation']
+[orchestrator] tool_use  → record_intent({"raw_text": "Guarantee 243 Mbps on the eMBB slice (SST=1) from 16:30 to 16:33 today (2026-11-18).", "sst": 1, "target_thp_mbps": 243, "window_start": "2026-11-18T16:30:00-03:00", "window_end": "2026-11-18T16:33:00-03:00"})
+[orchestrator] tool_result ← {"intent_id": 15, "status": "scheduled", "activates_at": "2026-11-18T16:30:00-03:00", "note": "Scheduled: do NOT call cn_nssmf_*/ran_nssmf_* for this intent now and do not call update_intent_status \u2014 the scheduler applies it at window_start and reverts it at window_end. Tell the operator it is scheduled and stop."}
+[orchestrator] done: The intent to guarantee 243 Mbps on the eMBB slice (SST=1) from 16:30 to 16:33 today has been scheduled. The scheduler will apply this intent at 16:30 and revert it at 16:33. No action is required now.
+10.11.0.1 - - [18/Nov/2026 19:26:58] "POST /intent HTTP/1.1" 200 -
+[scheduler] window opened for intent 15 (sst=1) — activating
+[scheduler] intent 15 activation: cn=applied ran=applied
+[scheduler] window expired for intent 15 (sst=1) — reverting
+[scheduler] http://cn-nssmf:8001 revert_qos intent=15 -> reverted
+[scheduler] http://ran-nssmf:8002 revert_resources intent=15 -> reverted

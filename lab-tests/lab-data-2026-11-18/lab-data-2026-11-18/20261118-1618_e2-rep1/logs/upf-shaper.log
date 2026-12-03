@@ -1,0 +1,4 @@
+[upf-shaper] sst=1 dev=ogstun mbr_dl=None -> rate=None
+10.11.0.60 - - [18/Nov/2026 19:14:05] "PUT /slices/1 HTTP/1.1" 200 -
+[upf-shaper] sst=1 dev=ogstun mbr_dl=None -> rate=None
+10.11.0.60 - - [18/Nov/2026 19:17:05] "PUT /slices/1 HTTP/1.1" 200 -

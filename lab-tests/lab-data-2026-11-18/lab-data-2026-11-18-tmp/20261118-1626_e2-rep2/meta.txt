@@ -1,0 +1,15 @@
+label: e2-rep2
+range_utc: 2026-11-18T19:11:30Z .. 2026-11-18T19:26:30Z
+host_time_at_collect: 2026-11-18 16:26:30 -03
+git: 733596a 4 uncommitted file(s)
+image[orchestrator]: minas-agent:local sha256:91b03e8ea8fd8c68e6009714ad7d96dd5671ca3719475d4ff8a4ec5f97096587
+image[cn-nssmf]: minas-agent:local sha256:91b03e8ea8fd8c68e6009714ad7d96dd5671ca3719475d4ff8a4ec5f97096587
+image[ran-nssmf]: minas-agent:local sha256:91b03e8ea8fd8c68e6009714ad7d96dd5671ca3719475d4ff8a4ec5f97096587
+image[nwdaf]: minas-agent:local sha256:91b03e8ea8fd8c68e6009714ad7d96dd5671ca3719475d4ff8a4ec5f97096587
+image[collector]: minas-agent:local sha256:91b03e8ea8fd8c68e6009714ad7d96dd5671ca3719475d4ff8a4ec5f97096587
+image[upf]: gradiant/open5gs:2.6.4 sha256:b986f69947cb80844f9d3e24d8eddf281e5a23693fae7e974d6861da65c44118
+image[upf-shaper]: minas-enforcer:local sha256:7dc5c8efea244998edb6d2bd22d27b32f5410f0d56c7fbd785d5e7eae783022c
+env[cn-nssmf]: ENFORCEMENT_MODE=real GUARDRAILS_ENABLED=true MINAS_MODEL=qwen2.5:7b OLLAMA_URL=http://10.11.0.1:11434 UC1_ENABLED=true UPF_SHAPING=false 
+env[ran-nssmf]: ENFORCEMENT_MODE=real ENFORCEMENT_TIMEOUT_S=150 GNB_SLICER_URL=http://10.11.0.1:8010 GUARDRAILS_ENABLED=true MINAS_MODEL=qwen2.5:7b OLLAMA_URL=http://10.11.0.1:11434 RAN_MBPS_PER_PRB=2.67 RAN_PRB_TOTAL=273 
+env[orchestrator]: GUARDRAILS_ENABLED=true MINAS_MODEL=qwen2.5:7b OLLAMA_URL=http://10.11.0.1:11434 RAG_ENABLED=true SLA_MONITOR_ENABLED=true 
+env[collector]: CORE_SOURCE=prometheus RAN_SOURCE=prometheus 

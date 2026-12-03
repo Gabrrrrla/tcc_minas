@@ -40,6 +40,10 @@ lab-data-*/
 enforcement probe/
 agents/benchmark/results/
 
+# Lab experiment results (versioned under lab-tests/)
+!lab-tests/
+!lab-tests/**
+
 # Ad hoc analysis scripts for the lab data
 /c.py
 /check_metrics.py

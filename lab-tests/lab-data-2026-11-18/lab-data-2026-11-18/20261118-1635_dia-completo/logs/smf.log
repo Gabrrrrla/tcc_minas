@@ -1,0 +1,2190 @@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:34:09.014[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:34:09.017[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:34:09.058[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:34:09.058[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:34:09.058[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7a9f0e0206f0]
+open5gs-smfd(+0xd46e) [0x55c5baeaa46e]
+open5gs-smfd(+0xc9a6) [0x55c5baea99a6]
+open5gs-smfd(+0xd220) [0x55c5baeaa220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7a9f0cfc3d0a]
+open5gs-smfd(+0xc8da) [0x55c5baea98da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:34:09.734[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:34:09.734[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:34:09.776[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:34:09.776[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:34:09.777[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x771331a2a6f0]
+open5gs-smfd(+0xd46e) [0x64d7d791146e]
+open5gs-smfd(+0xc9a6) [0x64d7d79109a6]
+open5gs-smfd(+0xd220) [0x64d7d7911220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7713309cdd0a]
+open5gs-smfd(+0xc8da) [0x64d7d79108da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:34:10.366[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:34:10.366[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:34:10.407[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:34:10.407[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:34:10.407[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7f2d2a4c16f0]
+open5gs-smfd(+0xd46e) [0x5cf66a1f846e]
+open5gs-smfd(+0xc9a6) [0x5cf66a1f79a6]
+open5gs-smfd(+0xd220) [0x5cf66a1f8220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7f2d29464d0a]
+open5gs-smfd(+0xc8da) [0x5cf66a1f78da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:34:11.166[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:34:11.166[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:34:11.225[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:34:11.225[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:34:11.225[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x78855e2346f0]
+open5gs-smfd(+0xd46e) [0x564dc845146e]
+open5gs-smfd(+0xc9a6) [0x564dc84509a6]
+open5gs-smfd(+0xd220) [0x564dc8451220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x78855d1d7d0a]
+open5gs-smfd(+0xc8da) [0x564dc84508da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:34:12.419[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:34:12.419[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:34:12.608[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:34:12.608[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:34:12.608[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x796ff6a596f0]
+open5gs-smfd(+0xd46e) [0x56226a0ef46e]
+open5gs-smfd(+0xc9a6) [0x56226a0ee9a6]
+open5gs-smfd(+0xd220) [0x56226a0ef220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x796ff59fcd0a]
+open5gs-smfd(+0xc8da) [0x56226a0ee8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:34:14.770[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:34:14.770[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:34:14.817[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:34:14.817[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:34:14.817[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x79e60e7976f0]
+open5gs-smfd(+0xd46e) [0x5dd53b84446e]
+open5gs-smfd(+0xc9a6) [0x5dd53b8439a6]
+open5gs-smfd(+0xd220) [0x5dd53b844220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x79e60d73ad0a]
+open5gs-smfd(+0xc8da) [0x5dd53b8438da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:34:18.388[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:34:18.388[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:34:18.433[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:34:18.433[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:34:18.433[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x734c5c4a86f0]
+open5gs-smfd(+0xd46e) [0x58c3ddb1546e]
+open5gs-smfd(+0xc9a6) [0x58c3ddb149a6]
+open5gs-smfd(+0xd220) [0x58c3ddb15220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x734c5b44bd0a]
+open5gs-smfd(+0xc8da) [0x58c3ddb148da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:34:25.197[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:34:25.197[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:34:25.242[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:34:25.243[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:34:25.243[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7a849f9c76f0]
+open5gs-smfd(+0xd46e) [0x588a0bb4a46e]
+open5gs-smfd(+0xc9a6) [0x588a0bb499a6]
+open5gs-smfd(+0xd220) [0x588a0bb4a220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7a849e96ad0a]
+open5gs-smfd(+0xc8da) [0x588a0bb498da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:34:38.400[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:34:38.400[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:34:38.446[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:34:38.446[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:34:38.446[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x77d7746176f0]
+open5gs-smfd(+0xd46e) [0x5a22fd70546e]
+open5gs-smfd(+0xc9a6) [0x5a22fd7049a6]
+open5gs-smfd(+0xd220) [0x5a22fd705220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x77d7735bad0a]
+open5gs-smfd(+0xc8da) [0x5a22fd7048da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:35:04.406[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:35:04.406[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:35:04.451[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:35:04.451[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:35:04.451[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x777fbb7f96f0]
+open5gs-smfd(+0xd46e) [0x5c706a40346e]
+open5gs-smfd(+0xc9a6) [0x5c706a4029a6]
+open5gs-smfd(+0xd220) [0x5c706a403220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x777fba79cd0a]
+open5gs-smfd(+0xc8da) [0x5c706a4028da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:35:56.006[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:35:56.006[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:35:56.051[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:35:56.051[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:35:56.051[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7009863176f0]
+open5gs-smfd(+0xd46e) [0x569c5285446e]
+open5gs-smfd(+0xc9a6) [0x569c528539a6]
+open5gs-smfd(+0xd220) [0x569c52854220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7009852bad0a]
+open5gs-smfd(+0xc8da) [0x569c528538da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:36:56.405[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:36:56.405[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:36:56.452[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:36:56.452[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:36:56.452[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7dde5cc1f6f0]
+open5gs-smfd(+0xd46e) [0x5d3e303b246e]
+open5gs-smfd(+0xc9a6) [0x5d3e303b19a6]
+open5gs-smfd(+0xd220) [0x5d3e303b2220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7dde5bbc2d0a]
+open5gs-smfd(+0xc8da) [0x5d3e303b18da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:37:56.821[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:37:56.821[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:37:56.866[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:37:56.866[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:37:56.866[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x70b1fe4986f0]
+open5gs-smfd(+0xd46e) [0x5583f1d3546e]
+open5gs-smfd(+0xc9a6) [0x5583f1d349a6]
+open5gs-smfd(+0xd220) [0x5583f1d35220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x70b1fd43bd0a]
+open5gs-smfd(+0xc8da) [0x5583f1d348da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:38:57.221[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:38:57.221[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:38:57.266[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:38:57.266[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:38:57.266[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7f2722c706f0]
+open5gs-smfd(+0xd46e) [0x6360e1f0446e]
+open5gs-smfd(+0xc9a6) [0x6360e1f039a6]
+open5gs-smfd(+0xd220) [0x6360e1f04220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7f2721c13d0a]
+open5gs-smfd(+0xc8da) [0x6360e1f038da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:39:57.623[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:39:57.623[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:39:57.668[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:39:57.668[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:39:57.668[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7c0c984cb6f0]
+open5gs-smfd(+0xd46e) [0x561687adc46e]
+open5gs-smfd(+0xc9a6) [0x561687adb9a6]
+open5gs-smfd(+0xd220) [0x561687adc220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7c0c9746ed0a]
+open5gs-smfd(+0xc8da) [0x561687adb8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:40:58.014[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:40:58.014[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:40:58.055[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:40:58.055[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:40:58.055[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x721bf79566f0]
+open5gs-smfd(+0xd46e) [0x5cc62e9af46e]
+open5gs-smfd(+0xc9a6) [0x5cc62e9ae9a6]
+open5gs-smfd(+0xd220) [0x5cc62e9af220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x721bf68f9d0a]
+open5gs-smfd(+0xc8da) [0x5cc62e9ae8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:41:58.376[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:41:58.377[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:41:58.418[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:41:58.418[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:41:58.418[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7e7896c0a6f0]
+open5gs-smfd(+0xd46e) [0x60185adb346e]
+open5gs-smfd(+0xc9a6) [0x60185adb29a6]
+open5gs-smfd(+0xd220) [0x60185adb3220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7e7895badd0a]
+open5gs-smfd(+0xc8da) [0x60185adb28da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:42:58.752[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:42:58.752[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:42:58.793[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:42:58.793[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:42:58.793[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7d7cb60746f0]
+open5gs-smfd(+0xd46e) [0x555f20d7446e]
+open5gs-smfd(+0xc9a6) [0x555f20d739a6]
+open5gs-smfd(+0xd220) [0x555f20d74220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7d7cb5017d0a]
+open5gs-smfd(+0xc8da) [0x555f20d738da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:43:59.118[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:43:59.118[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:43:59.160[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:43:59.160[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:43:59.160[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7398bed036f0]
+open5gs-smfd(+0xd46e) [0x5a4fa804346e]
+open5gs-smfd(+0xc9a6) [0x5a4fa80429a6]
+open5gs-smfd(+0xd220) [0x5a4fa8043220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7398bdca6d0a]
+open5gs-smfd(+0xc8da) [0x5a4fa80428da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:44:59.491[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:44:59.491[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:44:59.536[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:44:59.536[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:44:59.536[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x76f3e6da66f0]
+open5gs-smfd(+0xd46e) [0x5a4fa31e846e]
+open5gs-smfd(+0xc9a6) [0x5a4fa31e79a6]
+open5gs-smfd(+0xd220) [0x5a4fa31e8220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x76f3e5d49d0a]
+open5gs-smfd(+0xc8da) [0x5a4fa31e78da]
+/entrypoint.sh: line 43:     8 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:45:59.865[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:45:59.865[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:45:59.906[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:45:59.906[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:45:59.906[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x713e5a1566f0]
+open5gs-smfd(+0xd46e) [0x56e82902d46e]
+open5gs-smfd(+0xc9a6) [0x56e82902c9a6]
+open5gs-smfd(+0xd220) [0x56e82902d220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x713e590f9d0a]
+open5gs-smfd(+0xc8da) [0x56e82902c8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:47:00.235[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:47:00.236[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:47:00.277[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:47:00.277[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:47:00.277[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7f687339c6f0]
+open5gs-smfd(+0xd46e) [0x60099954646e]
+open5gs-smfd(+0xc9a6) [0x6009995459a6]
+open5gs-smfd(+0xd220) [0x600999546220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7f687233fd0a]
+open5gs-smfd(+0xc8da) [0x6009995458da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:48:00.592[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:48:00.592[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:48:00.633[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:48:00.633[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:48:00.633[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7d387823b6f0]
+open5gs-smfd(+0xd46e) [0x6532eb16a46e]
+open5gs-smfd(+0xc9a6) [0x6532eb1699a6]
+open5gs-smfd(+0xd220) [0x6532eb16a220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7d38771ded0a]
+open5gs-smfd(+0xc8da) [0x6532eb1698da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:49:00.937[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:49:00.938[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:49:00.979[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:49:00.979[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:49:00.979[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x761bf26626f0]
+open5gs-smfd(+0xd46e) [0x5db2e97c646e]
+open5gs-smfd(+0xc9a6) [0x5db2e97c59a6]
+open5gs-smfd(+0xd220) [0x5db2e97c6220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x761bf1605d0a]
+open5gs-smfd(+0xc8da) [0x5db2e97c58da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:50:01.368[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:50:01.368[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:50:01.414[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:50:01.414[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:50:01.414[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7a7359cdd6f0]
+open5gs-smfd(+0xd46e) [0x5b1d2f3bb46e]
+open5gs-smfd(+0xc9a6) [0x5b1d2f3ba9a6]
+open5gs-smfd(+0xd220) [0x5b1d2f3bb220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7a7358c80d0a]
+open5gs-smfd(+0xc8da) [0x5b1d2f3ba8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:51:01.843[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:51:01.843[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:51:01.884[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:51:01.884[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:51:01.884[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x718a3af706f0]
+open5gs-smfd(+0xd46e) [0x639d6803446e]
+open5gs-smfd(+0xc9a6) [0x639d680339a6]
+open5gs-smfd(+0xd220) [0x639d68034220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x718a39f13d0a]
+open5gs-smfd(+0xc8da) [0x639d680338da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:52:02.322[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:52:02.322[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:52:02.364[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:52:02.364[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:52:02.365[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7d1c0f73a6f0]
+open5gs-smfd(+0xd46e) [0x645d4c3a346e]
+open5gs-smfd(+0xc9a6) [0x645d4c3a29a6]
+open5gs-smfd(+0xd220) [0x645d4c3a3220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7d1c0e6ddd0a]
+open5gs-smfd(+0xc8da) [0x645d4c3a28da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:53:02.788[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:53:02.788[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:53:02.828[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:53:02.828[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:53:02.829[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7310362086f0]
+open5gs-smfd(+0xd46e) [0x57c13c6fc46e]
+open5gs-smfd(+0xc9a6) [0x57c13c6fb9a6]
+open5gs-smfd(+0xd220) [0x57c13c6fc220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7310351abd0a]
+open5gs-smfd(+0xc8da) [0x57c13c6fb8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:54:03.255[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:54:03.255[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:54:03.296[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:54:03.296[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:54:03.296[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x72ec58fd56f0]
+open5gs-smfd(+0xd46e) [0x55a13062a46e]
+open5gs-smfd(+0xc9a6) [0x55a1306299a6]
+open5gs-smfd(+0xd220) [0x55a13062a220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x72ec57f78d0a]
+open5gs-smfd(+0xc8da) [0x55a1306298da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:55:03.704[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:55:03.704[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:55:03.745[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:55:03.745[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:55:03.745[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7d07d906d6f0]
+open5gs-smfd(+0xd46e) [0x63fa5a69b46e]
+open5gs-smfd(+0xc9a6) [0x63fa5a69a9a6]
+open5gs-smfd(+0xd220) [0x63fa5a69b220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7d07d8010d0a]
+open5gs-smfd(+0xc8da) [0x63fa5a69a8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:56:04.179[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:56:04.179[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:56:04.221[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:56:04.221[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:56:04.221[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7e49e5b6e6f0]
+open5gs-smfd(+0xd46e) [0x5f4e259bc46e]
+open5gs-smfd(+0xc9a6) [0x5f4e259bb9a6]
+open5gs-smfd(+0xd220) [0x5f4e259bc220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7e49e4b11d0a]
+open5gs-smfd(+0xc8da) [0x5f4e259bb8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:57:04.641[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:57:04.641[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:57:04.683[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:57:04.683[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:57:04.683[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7fa7dd9df6f0]
+open5gs-smfd(+0xd46e) [0x5dbf242c346e]
+open5gs-smfd(+0xc9a6) [0x5dbf242c29a6]
+open5gs-smfd(+0xd220) [0x5dbf242c3220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7fa7dc982d0a]
+open5gs-smfd(+0xc8da) [0x5dbf242c28da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:58:05.087[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:58:05.087[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:58:05.156[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:58:05.156[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:58:05.156[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7294dd0c66f0]
+open5gs-smfd(+0xd46e) [0x6532348b446e]
+open5gs-smfd(+0xc9a6) [0x6532348b39a6]
+open5gs-smfd(+0xd220) [0x6532348b4220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7294dc069d0a]
+open5gs-smfd(+0xc8da) [0x6532348b38da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 16:59:05.579[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 16:59:05.579[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 16:59:05.620[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 16:59:05.620[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 16:59:05.620[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7accf42536f0]
+open5gs-smfd(+0xd46e) [0x5902f8ebc46e]
+open5gs-smfd(+0xc9a6) [0x5902f8ebb9a6]
+open5gs-smfd(+0xd220) [0x5902f8ebc220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7accf31f6d0a]
+open5gs-smfd(+0xc8da) [0x5902f8ebb8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:00:06.019[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:00:06.019[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:00:06.061[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:00:06.061[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:00:06.061[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x70b1bcc5e6f0]
+open5gs-smfd(+0xd46e) [0x5cfab7cf746e]
+open5gs-smfd(+0xc9a6) [0x5cfab7cf69a6]
+open5gs-smfd(+0xd220) [0x5cfab7cf7220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x70b1bbc01d0a]
+open5gs-smfd(+0xc8da) [0x5cfab7cf68da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:01:06.499[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:01:06.499[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:01:06.541[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:01:06.541[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:01:06.541[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7b2c822a36f0]
+open5gs-smfd(+0xd46e) [0x57b1f52f446e]
+open5gs-smfd(+0xc9a6) [0x57b1f52f39a6]
+open5gs-smfd(+0xd220) [0x57b1f52f4220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7b2c81246d0a]
+open5gs-smfd(+0xc8da) [0x57b1f52f38da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:02:06.960[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:02:06.960[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:02:07.002[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:02:07.002[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:02:07.002[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7b0695dd66f0]
+open5gs-smfd(+0xd46e) [0x5a7630a4e46e]
+open5gs-smfd(+0xc9a6) [0x5a7630a4d9a6]
+open5gs-smfd(+0xd220) [0x5a7630a4e220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7b0694d79d0a]
+open5gs-smfd(+0xc8da) [0x5a7630a4d8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:03:07.429[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:03:07.429[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:03:07.471[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:03:07.471[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:03:07.471[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x716e263346f0]
+open5gs-smfd(+0xd46e) [0x588cd984046e]
+open5gs-smfd(+0xc9a6) [0x588cd983f9a6]
+open5gs-smfd(+0xd220) [0x588cd9840220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x716e252d7d0a]
+open5gs-smfd(+0xc8da) [0x588cd983f8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:04:07.977[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:04:07.977[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:04:08.026[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:04:08.026[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:04:08.026[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x771ca33da6f0]
+open5gs-smfd(+0xd46e) [0x574bf171046e]
+open5gs-smfd(+0xc9a6) [0x574bf170f9a6]
+open5gs-smfd(+0xd220) [0x574bf1710220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x771ca237dd0a]
+open5gs-smfd(+0xc8da) [0x574bf170f8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:05:08.455[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:05:08.455[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:05:08.496[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:05:08.496[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:05:08.496[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x72f6d138b6f0]
+open5gs-smfd(+0xd46e) [0x5c6a34fad46e]
+open5gs-smfd(+0xc9a6) [0x5c6a34fac9a6]
+open5gs-smfd(+0xd220) [0x5c6a34fad220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x72f6d032ed0a]
+open5gs-smfd(+0xc8da) [0x5c6a34fac8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:06:08.925[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:06:08.925[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:06:08.965[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:06:08.966[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:06:08.966[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x74486bd5d6f0]
+open5gs-smfd(+0xd46e) [0x5a0d052d046e]
+open5gs-smfd(+0xc9a6) [0x5a0d052cf9a6]
+open5gs-smfd(+0xd220) [0x5a0d052d0220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x74486ad00d0a]
+open5gs-smfd(+0xc8da) [0x5a0d052cf8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:07:09.398[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:07:09.398[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:07:09.440[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:07:09.440[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:07:09.441[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x773b3d59e6f0]
+open5gs-smfd(+0xd46e) [0x589844dfa46e]
+open5gs-smfd(+0xc9a6) [0x589844df99a6]
+open5gs-smfd(+0xd220) [0x589844dfa220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x773b3c541d0a]
+open5gs-smfd(+0xc8da) [0x589844df98da]
+/entrypoint.sh: line 43:     8 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:08:09.864[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:08:09.864[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:08:09.905[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:08:09.905[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:08:09.905[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x754310d4f6f0]
+open5gs-smfd(+0xd46e) [0x5b8bcef9346e]
+open5gs-smfd(+0xc9a6) [0x5b8bcef929a6]
+open5gs-smfd(+0xd220) [0x5b8bcef93220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x75430fcf2d0a]
+open5gs-smfd(+0xc8da) [0x5b8bcef928da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:09:10.350[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:09:10.350[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:09:10.392[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:09:10.392[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:09:10.393[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7a1d655a86f0]
+open5gs-smfd(+0xd46e) [0x6400b652446e]
+open5gs-smfd(+0xc9a6) [0x6400b65239a6]
+open5gs-smfd(+0xd220) [0x6400b6524220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7a1d6454bd0a]
+open5gs-smfd(+0xc8da) [0x6400b65238da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:10:10.810[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:10:10.810[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:10:10.852[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:10:10.852[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:10:10.852[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7e3e6c69c6f0]
+open5gs-smfd(+0xd46e) [0x5cd7f2ac846e]
+open5gs-smfd(+0xc9a6) [0x5cd7f2ac79a6]
+open5gs-smfd(+0xd220) [0x5cd7f2ac8220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7e3e6b63fd0a]
+open5gs-smfd(+0xc8da) [0x5cd7f2ac78da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:11:11.265[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:11:11.265[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:11:11.307[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:11:11.307[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:11:11.307[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7d11ee31e6f0]
+open5gs-smfd(+0xd46e) [0x60a22992f46e]
+open5gs-smfd(+0xc9a6) [0x60a22992e9a6]
+open5gs-smfd(+0xd220) [0x60a22992f220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7d11ed2c1d0a]
+open5gs-smfd(+0xc8da) [0x60a22992e8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:12:11.818[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:12:11.818[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:12:11.859[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:12:11.859[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:12:11.860[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x771beac666f0]
+open5gs-smfd(+0xd46e) [0x63904fa2a46e]
+open5gs-smfd(+0xc9a6) [0x63904fa299a6]
+open5gs-smfd(+0xd220) [0x63904fa2a220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x771be9c09d0a]
+open5gs-smfd(+0xc8da) [0x63904fa298da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:13:12.273[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:13:12.273[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:13:12.314[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:13:12.314[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:13:12.314[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7e4ccbf436f0]
+open5gs-smfd(+0xd46e) [0x63d13f7c646e]
+open5gs-smfd(+0xc9a6) [0x63d13f7c59a6]
+open5gs-smfd(+0xd220) [0x63d13f7c6220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7e4ccaee6d0a]
+open5gs-smfd(+0xc8da) [0x63d13f7c58da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:14:12.741[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:14:12.741[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:14:12.784[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:14:12.784[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:14:12.784[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7fdf3d86c6f0]
+open5gs-smfd(+0xd46e) [0x618413b2d46e]
+open5gs-smfd(+0xc9a6) [0x618413b2c9a6]
+open5gs-smfd(+0xd220) [0x618413b2d220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7fdf3c80fd0a]
+open5gs-smfd(+0xc8da) [0x618413b2c8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:15:13.227[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:15:13.227[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:15:13.268[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:15:13.268[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:15:13.269[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x736f004236f0]
+open5gs-smfd(+0xd46e) [0x5f781c8a546e]
+open5gs-smfd(+0xc9a6) [0x5f781c8a49a6]
+open5gs-smfd(+0xd220) [0x5f781c8a5220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x736eff3c6d0a]
+open5gs-smfd(+0xc8da) [0x5f781c8a48da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:16:13.680[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:16:13.680[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:16:13.722[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:16:13.722[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:16:13.722[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7ada8e95e6f0]
+open5gs-smfd(+0xd46e) [0x5dab391ef46e]
+open5gs-smfd(+0xc9a6) [0x5dab391ee9a6]
+open5gs-smfd(+0xd220) [0x5dab391ef220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7ada8d901d0a]
+open5gs-smfd(+0xc8da) [0x5dab391ee8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:17:14.140[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:17:14.140[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:17:14.182[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:17:14.182[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:17:14.182[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7d1414fa96f0]
+open5gs-smfd(+0xd46e) [0x5aa5ae0d646e]
+open5gs-smfd(+0xc9a6) [0x5aa5ae0d59a6]
+open5gs-smfd(+0xd220) [0x5aa5ae0d6220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7d1413f4cd0a]
+open5gs-smfd(+0xc8da) [0x5aa5ae0d58da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:18:14.611[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:18:14.611[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:18:14.653[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:18:14.653[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:18:14.653[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7820d134d6f0]
+open5gs-smfd(+0xd46e) [0x618a8388f46e]
+open5gs-smfd(+0xc9a6) [0x618a8388e9a6]
+open5gs-smfd(+0xd220) [0x618a8388f220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7820d02f0d0a]
+open5gs-smfd(+0xc8da) [0x618a8388e8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:19:15.149[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:19:15.149[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:19:15.190[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:19:15.190[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:19:15.190[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x736ce56486f0]
+open5gs-smfd(+0xd46e) [0x5654ba2f746e]
+open5gs-smfd(+0xc9a6) [0x5654ba2f69a6]
+open5gs-smfd(+0xd220) [0x5654ba2f7220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x736ce45ebd0a]
+open5gs-smfd(+0xc8da) [0x5654ba2f68da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:20:15.652[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:20:15.652[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:20:15.694[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:20:15.694[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:20:15.694[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7d71adeda6f0]
+open5gs-smfd(+0xd46e) [0x55cfc927c46e]
+open5gs-smfd(+0xc9a6) [0x55cfc927b9a6]
+open5gs-smfd(+0xd220) [0x55cfc927c220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7d71ace7dd0a]
+open5gs-smfd(+0xc8da) [0x55cfc927b8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:21:16.103[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:21:16.103[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:21:16.147[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:21:16.147[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:21:16.147[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x740458fd86f0]
+open5gs-smfd(+0xd46e) [0x594818c8046e]
+open5gs-smfd(+0xc9a6) [0x594818c7f9a6]
+open5gs-smfd(+0xd220) [0x594818c80220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x740457f7bd0a]
+open5gs-smfd(+0xc8da) [0x594818c7f8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:22:16.581[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:22:16.581[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:22:16.622[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:22:16.622[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:22:16.622[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x765a25fef6f0]
+open5gs-smfd(+0xd46e) [0x5fab48cce46e]
+open5gs-smfd(+0xc9a6) [0x5fab48ccd9a6]
+open5gs-smfd(+0xd220) [0x5fab48cce220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x765a24f92d0a]
+open5gs-smfd(+0xc8da) [0x5fab48ccd8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:23:17.037[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:23:17.037[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:23:17.078[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:23:17.078[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:23:17.079[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7aacb4f2a6f0]
+open5gs-smfd(+0xd46e) [0x5f06d122246e]
+open5gs-smfd(+0xc9a6) [0x5f06d12219a6]
+open5gs-smfd(+0xd220) [0x5f06d1222220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7aacb3ecdd0a]
+open5gs-smfd(+0xc8da) [0x5f06d12218da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:24:17.520[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:24:17.520[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:24:17.562[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:24:17.562[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:24:17.562[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7b83d4d6f6f0]
+open5gs-smfd(+0xd46e) [0x62c6ab70146e]
+open5gs-smfd(+0xc9a6) [0x62c6ab7009a6]
+open5gs-smfd(+0xd220) [0x62c6ab701220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7b83d3d12d0a]
+open5gs-smfd(+0xc8da) [0x62c6ab7008da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:25:17.997[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:25:17.997[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:25:18.039[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:25:18.039[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:25:18.039[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7bb955b116f0]
+open5gs-smfd(+0xd46e) [0x59c8fbb7746e]
+open5gs-smfd(+0xc9a6) [0x59c8fbb769a6]
+open5gs-smfd(+0xd220) [0x59c8fbb77220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7bb954ab4d0a]
+open5gs-smfd(+0xc8da) [0x59c8fbb768da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:26:18.478[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:26:18.478[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:26:18.520[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:26:18.520[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:26:18.520[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x74bb04d556f0]
+open5gs-smfd(+0xd46e) [0x636b7229e46e]
+open5gs-smfd(+0xc9a6) [0x636b7229d9a6]
+open5gs-smfd(+0xd220) [0x636b7229e220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x74bb03cf8d0a]
+open5gs-smfd(+0xc8da) [0x636b7229d8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:27:18.957[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:27:18.957[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:27:19.000[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:27:19.000[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:27:19.000[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x79499cd396f0]
+open5gs-smfd(+0xd46e) [0x608a2bf7246e]
+open5gs-smfd(+0xc9a6) [0x608a2bf719a6]
+open5gs-smfd(+0xd220) [0x608a2bf72220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x79499bcdcd0a]
+open5gs-smfd(+0xc8da) [0x608a2bf718da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:28:19.426[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:28:19.426[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:28:19.469[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:28:19.469[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:28:19.469[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x78efb443e6f0]
+open5gs-smfd(+0xd46e) [0x6386d20c246e]
+open5gs-smfd(+0xc9a6) [0x6386d20c19a6]
+open5gs-smfd(+0xd220) [0x6386d20c2220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x78efb33e1d0a]
+open5gs-smfd(+0xc8da) [0x6386d20c18da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:29:19.865[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:29:19.865[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:29:19.907[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:29:19.907[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:29:19.907[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x70aa4a6cb6f0]
+open5gs-smfd(+0xd46e) [0x5f4ac115746e]
+open5gs-smfd(+0xc9a6) [0x5f4ac11569a6]
+open5gs-smfd(+0xd220) [0x5f4ac1157220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x70aa4966ed0a]
+open5gs-smfd(+0xc8da) [0x5f4ac11568da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:30:20.313[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:30:20.313[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:30:20.356[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:30:20.356[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:30:20.356[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7ce00cc666f0]
+open5gs-smfd(+0xd46e) [0x5bc6df44f46e]
+open5gs-smfd(+0xc9a6) [0x5bc6df44e9a6]
+open5gs-smfd(+0xd220) [0x5bc6df44f220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7ce00bc09d0a]
+open5gs-smfd(+0xc8da) [0x5bc6df44e8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:31:20.787[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:31:20.787[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:31:20.828[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:31:20.828[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:31:20.829[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7c796fc886f0]
+open5gs-smfd(+0xd46e) [0x5ed5c8ffd46e]
+open5gs-smfd(+0xc9a6) [0x5ed5c8ffc9a6]
+open5gs-smfd(+0xd220) [0x5ed5c8ffd220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7c796ec2bd0a]
+open5gs-smfd(+0xc8da) [0x5ed5c8ffc8da]
+/entrypoint.sh: line 43:     8 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:32:21.257[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:32:21.257[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:32:21.299[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:32:21.299[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:32:21.299[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x774e0d3786f0]
+open5gs-smfd(+0xd46e) [0x588a427bf46e]
+open5gs-smfd(+0xc9a6) [0x588a427be9a6]
+open5gs-smfd(+0xd220) [0x588a427bf220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x774e0c31bd0a]
+open5gs-smfd(+0xc8da) [0x588a427be8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:33:21.728[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:33:21.728[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:33:21.770[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:33:21.770[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:33:21.770[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7a322e19e6f0]
+open5gs-smfd(+0xd46e) [0x6170ef86b46e]
+open5gs-smfd(+0xc9a6) [0x6170ef86a9a6]
+open5gs-smfd(+0xd220) [0x6170ef86b220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7a322d141d0a]
+open5gs-smfd(+0xc8da) [0x6170ef86a8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:34:22.186[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:34:22.186[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:34:22.228[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:34:22.228[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:34:22.228[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7787f1ca66f0]
+open5gs-smfd(+0xd46e) [0x5e47cd58246e]
+open5gs-smfd(+0xc9a6) [0x5e47cd5819a6]
+open5gs-smfd(+0xd220) [0x5e47cd582220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7787f0c49d0a]
+open5gs-smfd(+0xc8da) [0x5e47cd5818da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:35:22.647[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:35:22.647[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:35:22.688[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:35:22.688[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:35:22.688[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x70c5697ec6f0]
+open5gs-smfd(+0xd46e) [0x5f7922dde46e]
+open5gs-smfd(+0xc9a6) [0x5f7922ddd9a6]
+open5gs-smfd(+0xd220) [0x5f7922dde220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x70c56878fd0a]
+open5gs-smfd(+0xc8da) [0x5f7922ddd8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:36:23.838[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:36:23.838[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:36:23.890[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:36:23.890[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:36:23.891[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7c91e13346f0]
+open5gs-smfd(+0xd46e) [0x57316e2f846e]
+open5gs-smfd(+0xc9a6) [0x57316e2f79a6]
+open5gs-smfd(+0xd220) [0x57316e2f8220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7c91e02d7d0a]
+open5gs-smfd(+0xc8da) [0x57316e2f78da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:37:24.330[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:37:24.330[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:37:24.378[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:37:24.378[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:37:24.378[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7fa31ed986f0]
+open5gs-smfd(+0xd46e) [0x6455c641346e]
+open5gs-smfd(+0xc9a6) [0x6455c64129a6]
+open5gs-smfd(+0xd220) [0x6455c6413220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7fa31dd3bd0a]
+open5gs-smfd(+0xc8da) [0x6455c64128da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:38:24.803[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:38:24.803[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:38:24.852[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:38:24.852[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:38:24.852[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7dbb579146f0]
+open5gs-smfd(+0xd46e) [0x6038a4b8d46e]
+open5gs-smfd(+0xc9a6) [0x6038a4b8c9a6]
+open5gs-smfd(+0xd220) [0x6038a4b8d220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7dbb568b7d0a]
+open5gs-smfd(+0xc8da) [0x6038a4b8c8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:39:25.304[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:39:25.304[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:39:25.354[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:39:25.354[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:39:25.354[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x772ad3b746f0]
+open5gs-smfd(+0xd46e) [0x59e80a49146e]
+open5gs-smfd(+0xc9a6) [0x59e80a4909a6]
+open5gs-smfd(+0xd220) [0x59e80a491220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x772ad2b17d0a]
+open5gs-smfd(+0xc8da) [0x59e80a4908da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:40:26.372[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:40:26.372[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:40:26.413[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:40:26.413[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:40:26.413[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7a8758dc66f0]
+open5gs-smfd(+0xd46e) [0x56238803646e]
+open5gs-smfd(+0xc9a6) [0x5623880359a6]
+open5gs-smfd(+0xd220) [0x562388036220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7a8757d69d0a]
+open5gs-smfd(+0xc8da) [0x5623880358da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:41:26.865[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:41:26.865[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:41:26.908[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:41:26.908[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:41:26.908[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x749471e0c6f0]
+open5gs-smfd(+0xd46e) [0x60324b21246e]
+open5gs-smfd(+0xc9a6) [0x60324b2119a6]
+open5gs-smfd(+0xd220) [0x60324b212220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x749470dafd0a]
+open5gs-smfd(+0xc8da) [0x60324b2118da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:42:27.440[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:42:27.440[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:42:27.483[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:42:27.483[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:42:27.483[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7ac7e08a66f0]
+open5gs-smfd(+0xd46e) [0x5e636b33846e]
+open5gs-smfd(+0xc9a6) [0x5e636b3379a6]
+open5gs-smfd(+0xd220) [0x5e636b338220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7ac7df849d0a]
+open5gs-smfd(+0xc8da) [0x5e636b3378da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:43:27.958[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:43:27.958[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:43:28.002[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:43:28.002[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:43:28.002[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x73b8c3d516f0]
+open5gs-smfd(+0xd46e) [0x639ade93446e]
+open5gs-smfd(+0xc9a6) [0x639ade9339a6]
+open5gs-smfd(+0xd220) [0x639ade934220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x73b8c2cf4d0a]
+open5gs-smfd(+0xc8da) [0x639ade9338da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:44:28.517[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:44:28.517[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:44:28.576[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:44:28.576[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:44:28.576[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7c5562c6d6f0]
+open5gs-smfd(+0xd46e) [0x5cd3be43046e]
+open5gs-smfd(+0xc9a6) [0x5cd3be42f9a6]
+open5gs-smfd(+0xd220) [0x5cd3be430220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7c5561c10d0a]
+open5gs-smfd(+0xc8da) [0x5cd3be42f8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:45:29.075[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:45:29.075[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:45:29.118[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:45:29.118[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:45:29.118[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7dd61fc916f0]
+open5gs-smfd(+0xd46e) [0x6246fbaa746e]
+open5gs-smfd(+0xc9a6) [0x6246fbaa69a6]
+open5gs-smfd(+0xd220) [0x6246fbaa7220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7dd61ec34d0a]
+open5gs-smfd(+0xc8da) [0x6246fbaa68da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:46:29.610[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:46:29.610[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:46:29.653[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:46:29.653[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:46:29.654[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7301fdb976f0]
+open5gs-smfd(+0xd46e) [0x628bec97446e]
+open5gs-smfd(+0xc9a6) [0x628bec9739a6]
+open5gs-smfd(+0xd220) [0x628bec974220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7301fcb3ad0a]
+open5gs-smfd(+0xc8da) [0x628bec9738da]
+/entrypoint.sh: line 43:     6 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:47:30.146[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:47:30.146[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:47:30.188[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:47:30.188[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:47:30.188[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x714b427516f0]
+open5gs-smfd(+0xd46e) [0x6316c33f546e]
+open5gs-smfd(+0xc9a6) [0x6316c33f49a6]
+open5gs-smfd(+0xd220) [0x6316c33f5220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x714b416f4d0a]
+open5gs-smfd(+0xc8da) [0x6316c33f48da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:48:30.705[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:48:30.705[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:48:30.751[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:48:30.751[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:48:30.751[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x71499bdfb6f0]
+open5gs-smfd(+0xd46e) [0x5f28d702a46e]
+open5gs-smfd(+0xc9a6) [0x5f28d70299a6]
+open5gs-smfd(+0xd220) [0x5f28d702a220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x71499ad9ed0a]
+open5gs-smfd(+0xc8da) [0x5f28d70298da]
+/entrypoint.sh: line 43:     6 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:49:31.244[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:49:31.244[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:49:31.288[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:49:31.288[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:49:31.288[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7f90a306f6f0]
+open5gs-smfd(+0xd46e) [0x5eb63ed7146e]
+open5gs-smfd(+0xc9a6) [0x5eb63ed709a6]
+open5gs-smfd(+0xd220) [0x5eb63ed71220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7f90a2012d0a]
+open5gs-smfd(+0xc8da) [0x5eb63ed708da]
+/entrypoint.sh: line 43:     6 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:50:31.826[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:50:31.826[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:50:31.877[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:50:31.877[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:50:31.877[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7a062bc6b6f0]
+open5gs-smfd(+0xd46e) [0x5a3bb3e8746e]
+open5gs-smfd(+0xc9a6) [0x5a3bb3e869a6]
+open5gs-smfd(+0xd220) [0x5a3bb3e87220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7a062ac0ed0a]
+open5gs-smfd(+0xc8da) [0x5a3bb3e868da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:51:32.457[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:51:32.457[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:51:32.503[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:51:32.503[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:51:32.503[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x794adb29b6f0]
+open5gs-smfd(+0xd46e) [0x5eb42c6fe46e]
+open5gs-smfd(+0xc9a6) [0x5eb42c6fd9a6]
+open5gs-smfd(+0xd220) [0x5eb42c6fe220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x794ada23ed0a]
+open5gs-smfd(+0xc8da) [0x5eb42c6fd8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:52:33.047[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:52:33.047[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:52:33.100[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:52:33.100[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:52:33.100[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7c73e6fd56f0]
+open5gs-smfd(+0xd46e) [0x63d73e76446e]
+open5gs-smfd(+0xc9a6) [0x63d73e7639a6]
+open5gs-smfd(+0xd220) [0x63d73e764220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7c73e5f78d0a]
+open5gs-smfd(+0xc8da) [0x63d73e7638da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:53:33.664[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:53:33.664[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:53:33.714[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:53:33.714[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:53:33.714[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x74ed8e5046f0]
+open5gs-smfd(+0xd46e) [0x616acbdb746e]
+open5gs-smfd(+0xc9a6) [0x616acbdb69a6]
+open5gs-smfd(+0xd220) [0x616acbdb7220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x74ed8d4a7d0a]
+open5gs-smfd(+0xc8da) [0x616acbdb68da]
+/entrypoint.sh: line 43:     6 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:54:34.268[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:54:34.268[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:54:34.321[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:54:34.321[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:54:34.321[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7998ff86b6f0]
+open5gs-smfd(+0xd46e) [0x621ab841346e]
+open5gs-smfd(+0xc9a6) [0x621ab84129a6]
+open5gs-smfd(+0xd220) [0x621ab8413220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7998fe80ed0a]
+open5gs-smfd(+0xc8da) [0x621ab84128da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:55:34.855[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:55:34.855[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:55:34.902[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:55:34.902[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:55:34.902[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x713eb77d56f0]
+open5gs-smfd(+0xd46e) [0x5976717f646e]
+open5gs-smfd(+0xc9a6) [0x5976717f59a6]
+open5gs-smfd(+0xd220) [0x5976717f6220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x713eb6778d0a]
+open5gs-smfd(+0xc8da) [0x5976717f58da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:56:35.455[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:56:35.455[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:56:35.498[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:56:35.498[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:56:35.498[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7f888c1c96f0]
+open5gs-smfd(+0xd46e) [0x61d1dfdf946e]
+open5gs-smfd(+0xc9a6) [0x61d1dfdf89a6]
+open5gs-smfd(+0xd220) [0x61d1dfdf9220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7f888b16cd0a]
+open5gs-smfd(+0xc8da) [0x61d1dfdf88da]
+/entrypoint.sh: line 43:     6 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:57:36.020[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:57:36.020[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:57:36.065[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:57:36.065[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:57:36.065[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7c753202b6f0]
+open5gs-smfd(+0xd46e) [0x5f309110a46e]
+open5gs-smfd(+0xc9a6) [0x5f30911099a6]
+open5gs-smfd(+0xd220) [0x5f309110a220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7c7530fced0a]
+open5gs-smfd(+0xc8da) [0x5f30911098da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:58:36.594[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:58:36.594[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:58:36.649[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:58:36.649[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:58:36.649[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7dc3fbaca6f0]
+open5gs-smfd(+0xd46e) [0x57904119c46e]
+open5gs-smfd(+0xc9a6) [0x57904119b9a6]
+open5gs-smfd(+0xd220) [0x57904119c220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7dc3faa6dd0a]
+open5gs-smfd(+0xc8da) [0x57904119b8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 17:59:37.195[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 17:59:37.195[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 17:59:37.243[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 17:59:37.243[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 17:59:37.243[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7c9096bbb6f0]
+open5gs-smfd(+0xd46e) [0x5807b96ef46e]
+open5gs-smfd(+0xc9a6) [0x5807b96ee9a6]
+open5gs-smfd(+0xd220) [0x5807b96ef220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7c9095b5ed0a]
+open5gs-smfd(+0xc8da) [0x5807b96ee8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:00:37.681[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:00:37.681[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:00:37.723[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:00:37.723[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:00:37.724[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7b2735cbc6f0]
+open5gs-smfd(+0xd46e) [0x61688696b46e]
+open5gs-smfd(+0xc9a6) [0x61688696a9a6]
+open5gs-smfd(+0xd220) [0x61688696b220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7b2734c5fd0a]
+open5gs-smfd(+0xc8da) [0x61688696a8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:01:38.213[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:01:38.213[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:01:38.255[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:01:38.255[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:01:38.255[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7fc9132256f0]
+open5gs-smfd(+0xd46e) [0x64111753c46e]
+open5gs-smfd(+0xc9a6) [0x64111753b9a6]
+open5gs-smfd(+0xd220) [0x64111753c220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7fc9121c8d0a]
+open5gs-smfd(+0xc8da) [0x64111753b8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:02:38.689[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:02:38.689[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:02:38.730[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:02:38.731[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:02:38.731[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7dc0738166f0]
+open5gs-smfd(+0xd46e) [0x568146ee546e]
+open5gs-smfd(+0xc9a6) [0x568146ee49a6]
+open5gs-smfd(+0xd220) [0x568146ee5220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7dc0727b9d0a]
+open5gs-smfd(+0xc8da) [0x568146ee48da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:03:39.136[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:03:39.136[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:03:39.178[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:03:39.178[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:03:39.178[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7d4b158696f0]
+open5gs-smfd(+0xd46e) [0x5ed5a541446e]
+open5gs-smfd(+0xc9a6) [0x5ed5a54139a6]
+open5gs-smfd(+0xd220) [0x5ed5a5414220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7d4b1480cd0a]
+open5gs-smfd(+0xc8da) [0x5ed5a54138da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:04:39.610[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:04:39.610[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:04:39.652[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:04:39.652[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:04:39.652[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7b412060b6f0]
+open5gs-smfd(+0xd46e) [0x58e65f8d746e]
+open5gs-smfd(+0xc9a6) [0x58e65f8d69a6]
+open5gs-smfd(+0xd220) [0x58e65f8d7220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7b411f5aed0a]
+open5gs-smfd(+0xc8da) [0x58e65f8d68da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:05:40.049[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:05:40.049[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:05:40.091[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:05:40.091[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:05:40.091[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7180efc346f0]
+open5gs-smfd(+0xd46e) [0x5ffe402ec46e]
+open5gs-smfd(+0xc9a6) [0x5ffe402eb9a6]
+open5gs-smfd(+0xd220) [0x5ffe402ec220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7180eebd7d0a]
+open5gs-smfd(+0xc8da) [0x5ffe402eb8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:06:40.523[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:06:40.524[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:06:40.565[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:06:40.565[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:06:40.565[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7910fa1f66f0]
+open5gs-smfd(+0xd46e) [0x60c2d252e46e]
+open5gs-smfd(+0xc9a6) [0x60c2d252d9a6]
+open5gs-smfd(+0xd220) [0x60c2d252e220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7910f9199d0a]
+open5gs-smfd(+0xc8da) [0x60c2d252d8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:07:40.994[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:07:40.994[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:07:41.065[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:07:41.065[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:07:41.065[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x77ed751b56f0]
+open5gs-smfd(+0xd46e) [0x5ca03468d46e]
+open5gs-smfd(+0xc9a6) [0x5ca03468c9a6]
+open5gs-smfd(+0xd220) [0x5ca03468d220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x77ed74158d0a]
+open5gs-smfd(+0xc8da) [0x5ca03468c8da]
+/entrypoint.sh: line 43:     8 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:08:41.486[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:08:41.486[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:08:41.528[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:08:41.528[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:08:41.528[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x70b36a11b6f0]
+open5gs-smfd(+0xd46e) [0x62afb7f1046e]
+open5gs-smfd(+0xc9a6) [0x62afb7f0f9a6]
+open5gs-smfd(+0xd220) [0x62afb7f10220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x70b3690bed0a]
+open5gs-smfd(+0xc8da) [0x62afb7f0f8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:09:41.970[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:09:41.970[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:09:42.012[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:09:42.012[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:09:42.012[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7504f5f196f0]
+open5gs-smfd(+0xd46e) [0x55919c73246e]
+open5gs-smfd(+0xc9a6) [0x55919c7319a6]
+open5gs-smfd(+0xd220) [0x55919c732220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7504f4ebcd0a]
+open5gs-smfd(+0xc8da) [0x55919c7318da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:10:42.433[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:10:42.433[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:10:42.476[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:10:42.476[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:10:42.476[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x78025bc7b6f0]
+open5gs-smfd(+0xd46e) [0x57c94d51c46e]
+open5gs-smfd(+0xc9a6) [0x57c94d51b9a6]
+open5gs-smfd(+0xd220) [0x57c94d51c220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x78025ac1ed0a]
+open5gs-smfd(+0xc8da) [0x57c94d51b8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:11:42.890[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:11:42.890[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:11:42.931[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:11:42.931[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:11:42.931[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x745a7137f6f0]
+open5gs-smfd(+0xd46e) [0x5fff3375c46e]
+open5gs-smfd(+0xc9a6) [0x5fff3375b9a6]
+open5gs-smfd(+0xd220) [0x5fff3375c220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x745a70322d0a]
+open5gs-smfd(+0xc8da) [0x5fff3375b8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:12:43.371[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:12:43.371[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:12:43.413[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:12:43.413[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:12:43.413[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x71a89b7456f0]
+open5gs-smfd(+0xd46e) [0x5c9e69f5046e]
+open5gs-smfd(+0xc9a6) [0x5c9e69f4f9a6]
+open5gs-smfd(+0xd220) [0x5c9e69f50220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x71a89a6e8d0a]
+open5gs-smfd(+0xc8da) [0x5c9e69f4f8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:13:43.851[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:13:43.851[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:13:43.894[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:13:43.894[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:13:43.894[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7b5f750a76f0]
+open5gs-smfd(+0xd46e) [0x5dd28a0bb46e]
+open5gs-smfd(+0xc9a6) [0x5dd28a0ba9a6]
+open5gs-smfd(+0xd220) [0x5dd28a0bb220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7b5f7404ad0a]
+open5gs-smfd(+0xc8da) [0x5dd28a0ba8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:14:44.335[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:14:44.335[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:14:44.376[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:14:44.376[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:14:44.376[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7361df9ed6f0]
+open5gs-smfd(+0xd46e) [0x5c01d695a46e]
+open5gs-smfd(+0xc9a6) [0x5c01d69599a6]
+open5gs-smfd(+0xd220) [0x5c01d695a220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7361de990d0a]
+open5gs-smfd(+0xc8da) [0x5c01d69598da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:15:44.810[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:15:44.810[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:15:44.852[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:15:44.852[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:15:44.852[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x74636fdba6f0]
+open5gs-smfd(+0xd46e) [0x6223c93b846e]
+open5gs-smfd(+0xc9a6) [0x6223c93b79a6]
+open5gs-smfd(+0xd220) [0x6223c93b8220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x74636ed5dd0a]
+open5gs-smfd(+0xc8da) [0x6223c93b78da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:16:45.298[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:16:45.298[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:16:45.340[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:16:45.340[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:16:45.340[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7bb982d626f0]
+open5gs-smfd(+0xd46e) [0x5f5b9a92346e]
+open5gs-smfd(+0xc9a6) [0x5f5b9a9229a6]
+open5gs-smfd(+0xd220) [0x5f5b9a923220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7bb981d05d0a]
+open5gs-smfd(+0xc8da) [0x5f5b9a9228da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:17:45.774[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:17:45.774[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:17:45.816[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:17:45.816[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:17:45.816[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7c73f876b6f0]
+open5gs-smfd(+0xd46e) [0x575639ef946e]
+open5gs-smfd(+0xc9a6) [0x575639ef89a6]
+open5gs-smfd(+0xd220) [0x575639ef9220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7c73f770ed0a]
+open5gs-smfd(+0xc8da) [0x575639ef88da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:18:46.221[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:18:46.221[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:18:46.262[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:18:46.262[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:18:46.262[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x769543e5c6f0]
+open5gs-smfd(+0xd46e) [0x5dab10abe46e]
+open5gs-smfd(+0xc9a6) [0x5dab10abd9a6]
+open5gs-smfd(+0xd220) [0x5dab10abe220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x769542dffd0a]
+open5gs-smfd(+0xc8da) [0x5dab10abd8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:19:46.691[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:19:46.691[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:19:46.733[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:19:46.733[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:19:46.734[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7988aa0446f0]
+open5gs-smfd(+0xd46e) [0x607388ab046e]
+open5gs-smfd(+0xc9a6) [0x607388aaf9a6]
+open5gs-smfd(+0xd220) [0x607388ab0220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7988a8fe7d0a]
+open5gs-smfd(+0xc8da) [0x607388aaf8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:20:47.156[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:20:47.156[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:20:47.197[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:20:47.197[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:20:47.197[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x744943e866f0]
+open5gs-smfd(+0xd46e) [0x57aedebbd46e]
+open5gs-smfd(+0xc9a6) [0x57aedebbc9a6]
+open5gs-smfd(+0xd220) [0x57aedebbd220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x744942e29d0a]
+open5gs-smfd(+0xc8da) [0x57aedebbc8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:21:47.629[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:21:47.629[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:21:47.671[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:21:47.671[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:21:47.671[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x73848b43b6f0]
+open5gs-smfd(+0xd46e) [0x563d9b09046e]
+open5gs-smfd(+0xc9a6) [0x563d9b08f9a6]
+open5gs-smfd(+0xd220) [0x563d9b090220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x73848a3ded0a]
+open5gs-smfd(+0xc8da) [0x563d9b08f8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:22:48.097[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:22:48.097[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:22:48.139[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:22:48.139[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:22:48.139[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x703de94da6f0]
+open5gs-smfd(+0xd46e) [0x58f0c090646e]
+open5gs-smfd(+0xc9a6) [0x58f0c09059a6]
+open5gs-smfd(+0xd220) [0x58f0c0906220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x703de847dd0a]
+open5gs-smfd(+0xc8da) [0x58f0c09058da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:23:48.565[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:23:48.565[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:23:48.607[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:23:48.607[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:23:48.607[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7f86b74a16f0]
+open5gs-smfd(+0xd46e) [0x5f1b11c2746e]
+open5gs-smfd(+0xc9a6) [0x5f1b11c269a6]
+open5gs-smfd(+0xd220) [0x5f1b11c27220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7f86b6444d0a]
+open5gs-smfd(+0xc8da) [0x5f1b11c268da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:24:49.042[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:24:49.042[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:24:49.084[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:24:49.084[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:24:49.084[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7ea1e89496f0]
+open5gs-smfd(+0xd46e) [0x5ef19d4e446e]
+open5gs-smfd(+0xc9a6) [0x5ef19d4e39a6]
+open5gs-smfd(+0xd220) [0x5ef19d4e4220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7ea1e78ecd0a]
+open5gs-smfd(+0xc8da) [0x5ef19d4e38da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:25:49.513[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:25:49.513[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:25:49.554[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:25:49.554[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:25:49.554[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x74c9048486f0]
+open5gs-smfd(+0xd46e) [0x5f0c7fb3446e]
+open5gs-smfd(+0xc9a6) [0x5f0c7fb339a6]
+open5gs-smfd(+0xd220) [0x5f0c7fb34220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x74c9037ebd0a]
+open5gs-smfd(+0xc8da) [0x5f0c7fb338da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:26:49.945[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:26:49.945[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:26:49.986[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:26:49.987[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:26:49.987[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7d1a5feeb6f0]
+open5gs-smfd(+0xd46e) [0x5b803b59446e]
+open5gs-smfd(+0xc9a6) [0x5b803b5939a6]
+open5gs-smfd(+0xd220) [0x5b803b594220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7d1a5ee8ed0a]
+open5gs-smfd(+0xc8da) [0x5b803b5938da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:27:50.411[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:27:50.411[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:27:50.452[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:27:50.452[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:27:50.452[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x73b38c2746f0]
+open5gs-smfd(+0xd46e) [0x5deefcf1c46e]
+open5gs-smfd(+0xc9a6) [0x5deefcf1b9a6]
+open5gs-smfd(+0xd220) [0x5deefcf1c220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x73b38b217d0a]
+open5gs-smfd(+0xc8da) [0x5deefcf1b8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:28:50.981[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:28:50.981[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:28:51.024[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:28:51.024[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:28:51.024[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7b3bb504f6f0]
+open5gs-smfd(+0xd46e) [0x5adddc8ad46e]
+open5gs-smfd(+0xc9a6) [0x5adddc8ac9a6]
+open5gs-smfd(+0xd220) [0x5adddc8ad220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7b3bb3ff2d0a]
+open5gs-smfd(+0xc8da) [0x5adddc8ac8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:29:51.546[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:29:51.546[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:29:51.592[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:29:51.592[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:29:51.593[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x748a3c6a16f0]
+open5gs-smfd(+0xd46e) [0x5ca8427ed46e]
+open5gs-smfd(+0xc9a6) [0x5ca8427ec9a6]
+open5gs-smfd(+0xd220) [0x5ca8427ed220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x748a3b644d0a]
+open5gs-smfd(+0xc8da) [0x5ca8427ec8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:30:52.106[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:30:52.106[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:30:52.148[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:30:52.149[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:30:52.149[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x79418f81c6f0]
+open5gs-smfd(+0xd46e) [0x583c8b43146e]
+open5gs-smfd(+0xc9a6) [0x583c8b4309a6]
+open5gs-smfd(+0xd220) [0x583c8b431220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x79418e7bfd0a]
+open5gs-smfd(+0xc8da) [0x583c8b4308da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:31:52.677[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:31:52.677[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:31:52.721[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:31:52.721[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:31:52.721[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x70d8d91a26f0]
+open5gs-smfd(+0xd46e) [0x63261905746e]
+open5gs-smfd(+0xc9a6) [0x6326190569a6]
+open5gs-smfd(+0xd220) [0x632619057220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x70d8d8145d0a]
+open5gs-smfd(+0xc8da) [0x6326190568da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:32:53.221[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:32:53.221[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:32:53.264[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:32:53.264[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:32:53.264[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7cc3e90d46f0]
+open5gs-smfd(+0xd46e) [0x5ab1a2fd346e]
+open5gs-smfd(+0xc9a6) [0x5ab1a2fd29a6]
+open5gs-smfd(+0xd220) [0x5ab1a2fd3220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7cc3e8077d0a]
+open5gs-smfd(+0xc8da) [0x5ab1a2fd28da]
+/entrypoint.sh: line 43:     6 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:33:53.763[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:33:53.763[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:33:53.807[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:33:53.807[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:33:53.807[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x74c066abf6f0]
+open5gs-smfd(+0xd46e) [0x62ead824446e]
+open5gs-smfd(+0xc9a6) [0x62ead82439a6]
+open5gs-smfd(+0xd220) [0x62ead8244220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x74c065a62d0a]
+open5gs-smfd(+0xc8da) [0x62ead82438da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:34:54.246[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:34:54.246[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:34:54.288[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:34:54.288[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:34:54.288[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x762ad85a16f0]
+open5gs-smfd(+0xd46e) [0x616cd294b46e]
+open5gs-smfd(+0xc9a6) [0x616cd294a9a6]
+open5gs-smfd(+0xd220) [0x616cd294b220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x762ad7544d0a]
+open5gs-smfd(+0xc8da) [0x616cd294a8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:35:54.708[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:35:54.708[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:35:54.751[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:35:54.751[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:35:54.751[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x76aea732e6f0]
+open5gs-smfd(+0xd46e) [0x5a0fa378f46e]
+open5gs-smfd(+0xc9a6) [0x5a0fa378e9a6]
+open5gs-smfd(+0xd220) [0x5a0fa378f220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x76aea62d1d0a]
+open5gs-smfd(+0xc8da) [0x5a0fa378e8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:36:55.184[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:36:55.184[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:36:55.226[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:36:55.226[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:36:55.226[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x795c8965c6f0]
+open5gs-smfd(+0xd46e) [0x57208a37946e]
+open5gs-smfd(+0xc9a6) [0x57208a3789a6]
+open5gs-smfd(+0xd220) [0x57208a379220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x795c885ffd0a]
+open5gs-smfd(+0xc8da) [0x57208a3788da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:37:55.664[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:37:55.664[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:37:55.706[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:37:55.706[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:37:55.706[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x70d357ef76f0]
+open5gs-smfd(+0xd46e) [0x5accb60cb46e]
+open5gs-smfd(+0xc9a6) [0x5accb60ca9a6]
+open5gs-smfd(+0xd220) [0x5accb60cb220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x70d356e9ad0a]
+open5gs-smfd(+0xc8da) [0x5accb60ca8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:38:56.101[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:38:56.101[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:38:56.142[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:38:56.142[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:38:56.142[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x74851d08c6f0]
+open5gs-smfd(+0xd46e) [0x5d69931ca46e]
+open5gs-smfd(+0xc9a6) [0x5d69931c99a6]
+open5gs-smfd(+0xd220) [0x5d69931ca220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x74851c02fd0a]
+open5gs-smfd(+0xc8da) [0x5d69931c98da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:39:56.547[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:39:56.547[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:39:56.590[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:39:56.590[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:39:56.590[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7355ae88c6f0]
+open5gs-smfd(+0xd46e) [0x56dcc485146e]
+open5gs-smfd(+0xc9a6) [0x56dcc48509a6]
+open5gs-smfd(+0xd220) [0x56dcc4851220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7355ad82fd0a]
+open5gs-smfd(+0xc8da) [0x56dcc48508da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:40:56.991[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:40:56.991[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:40:57.033[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:40:57.033[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:40:57.033[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x756bb7efb6f0]
+open5gs-smfd(+0xd46e) [0x5cd6c6c1c46e]
+open5gs-smfd(+0xc9a6) [0x5cd6c6c1b9a6]
+open5gs-smfd(+0xd220) [0x5cd6c6c1c220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x756bb6e9ed0a]
+open5gs-smfd(+0xc8da) [0x5cd6c6c1b8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:41:57.445[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:41:57.445[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:41:57.486[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:41:57.487[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:41:57.487[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x715b5ff436f0]
+open5gs-smfd(+0xd46e) [0x5c613fd8946e]
+open5gs-smfd(+0xc9a6) [0x5c613fd889a6]
+open5gs-smfd(+0xd220) [0x5c613fd89220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x715b5eee6d0a]
+open5gs-smfd(+0xc8da) [0x5c613fd888da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:42:57.910[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:42:57.910[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:42:57.951[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:42:57.951[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:42:57.951[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7f4da8d5c6f0]
+open5gs-smfd(+0xd46e) [0x55ce8a20246e]
+open5gs-smfd(+0xc9a6) [0x55ce8a2019a6]
+open5gs-smfd(+0xd220) [0x55ce8a202220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7f4da7cffd0a]
+open5gs-smfd(+0xc8da) [0x55ce8a2018da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:43:58.368[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:43:58.368[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:43:58.410[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:43:58.410[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:43:58.410[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7308eee026f0]
+open5gs-smfd(+0xd46e) [0x59568820e46e]
+open5gs-smfd(+0xc9a6) [0x59568820d9a6]
+open5gs-smfd(+0xd220) [0x59568820e220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7308edda5d0a]
+open5gs-smfd(+0xc8da) [0x59568820d8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:44:58.810[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:44:58.810[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:44:58.851[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:44:58.851[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:44:58.852[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7f200991f6f0]
+open5gs-smfd(+0xd46e) [0x61e97031146e]
+open5gs-smfd(+0xc9a6) [0x61e9703109a6]
+open5gs-smfd(+0xd220) [0x61e970311220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7f20088c2d0a]
+open5gs-smfd(+0xc8da) [0x61e9703108da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:45:59.319[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:45:59.319[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:45:59.361[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:45:59.361[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:45:59.362[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x71261f3f06f0]
+open5gs-smfd(+0xd46e) [0x55694e5f046e]
+open5gs-smfd(+0xc9a6) [0x55694e5ef9a6]
+open5gs-smfd(+0xd220) [0x55694e5f0220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x71261e393d0a]
+open5gs-smfd(+0xc8da) [0x55694e5ef8da]
+/entrypoint.sh: line 43:     6 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:46:59.794[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:46:59.794[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:46:59.835[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:46:59.835[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:46:59.835[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7a95e60a86f0]
+open5gs-smfd(+0xd46e) [0x5892718a646e]
+open5gs-smfd(+0xc9a6) [0x5892718a59a6]
+open5gs-smfd(+0xd220) [0x5892718a6220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7a95e504bd0a]
+open5gs-smfd(+0xc8da) [0x5892718a58da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:48:00.281[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:48:00.281[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:48:00.323[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:48:00.323[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:48:00.323[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7d7bf1fe16f0]
+open5gs-smfd(+0xd46e) [0x5ee9d37f146e]
+open5gs-smfd(+0xc9a6) [0x5ee9d37f09a6]
+open5gs-smfd(+0xd220) [0x5ee9d37f1220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7d7bf0f84d0a]
+open5gs-smfd(+0xc8da) [0x5ee9d37f08da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:49:00.757[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:49:00.757[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:49:00.799[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:49:00.799[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:49:00.799[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7edb09e4c6f0]
+open5gs-smfd(+0xd46e) [0x63ca6d10e46e]
+open5gs-smfd(+0xc9a6) [0x63ca6d10d9a6]
+open5gs-smfd(+0xd220) [0x63ca6d10e220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7edb08defd0a]
+open5gs-smfd(+0xc8da) [0x63ca6d10d8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:50:01.211[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:50:01.211[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:50:01.253[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:50:01.253[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:50:01.254[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7c4708f356f0]
+open5gs-smfd(+0xd46e) [0x582a049d046e]
+open5gs-smfd(+0xc9a6) [0x582a049cf9a6]
+open5gs-smfd(+0xd220) [0x582a049d0220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7c4707ed8d0a]
+open5gs-smfd(+0xc8da) [0x582a049cf8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:51:01.670[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:51:01.670[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:51:01.712[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:51:01.712[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:51:01.712[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7d78bc33d6f0]
+open5gs-smfd(+0xd46e) [0x5c7373d0c46e]
+open5gs-smfd(+0xc9a6) [0x5c7373d0b9a6]
+open5gs-smfd(+0xd220) [0x5c7373d0c220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7d78bb2e0d0a]
+open5gs-smfd(+0xc8da) [0x5c7373d0b8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:52:02.128[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:52:02.128[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:52:02.170[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:52:02.170[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:52:02.171[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7cd79f9ee6f0]
+open5gs-smfd(+0xd46e) [0x55c338ff646e]
+open5gs-smfd(+0xc9a6) [0x55c338ff59a6]
+open5gs-smfd(+0xd220) [0x55c338ff6220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7cd79e991d0a]
+open5gs-smfd(+0xc8da) [0x55c338ff58da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:53:02.595[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:53:02.595[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:53:02.637[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:53:02.637[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:53:02.637[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7a30e8edb6f0]
+open5gs-smfd(+0xd46e) [0x60b2fe7ea46e]
+open5gs-smfd(+0xc9a6) [0x60b2fe7e99a6]
+open5gs-smfd(+0xd220) [0x60b2fe7ea220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7a30e7e7ed0a]
+open5gs-smfd(+0xc8da) [0x60b2fe7e98da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:54:03.055[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:54:03.055[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:54:03.096[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:54:03.096[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:54:03.096[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7f1ffdea16f0]
+open5gs-smfd(+0xd46e) [0x6404b4cba46e]
+open5gs-smfd(+0xc9a6) [0x6404b4cb99a6]
+open5gs-smfd(+0xd220) [0x6404b4cba220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7f1ffce44d0a]
+open5gs-smfd(+0xc8da) [0x6404b4cb98da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:55:03.510[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:55:03.510[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:55:03.551[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:55:03.551[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:55:03.551[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x78e635ce96f0]
+open5gs-smfd(+0xd46e) [0x5b3954dcd46e]
+open5gs-smfd(+0xc9a6) [0x5b3954dcc9a6]
+open5gs-smfd(+0xd220) [0x5b3954dcd220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x78e634c8cd0a]
+open5gs-smfd(+0xc8da) [0x5b3954dcc8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:56:03.966[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:56:03.966[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:56:04.020[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:56:04.020[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:56:04.020[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7e26bfeb66f0]
+open5gs-smfd(+0xd46e) [0x5d73d714446e]
+open5gs-smfd(+0xc9a6) [0x5d73d71439a6]
+open5gs-smfd(+0xd220) [0x5d73d7144220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7e26bee59d0a]
+open5gs-smfd(+0xc8da) [0x5d73d71438da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:57:04.426[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:57:04.426[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:57:04.468[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:57:04.468[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:57:04.468[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x78527429c6f0]
+open5gs-smfd(+0xd46e) [0x5d76b0ca346e]
+open5gs-smfd(+0xc9a6) [0x5d76b0ca29a6]
+open5gs-smfd(+0xd220) [0x5d76b0ca3220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x78527323fd0a]
+open5gs-smfd(+0xc8da) [0x5d76b0ca28da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:58:04.873[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:58:04.873[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:58:04.915[0m: [[33msock[0m] [1;33mERROR[0m: getaddrinfo(0:scp:7777:0x0) failed (11:Resource temporarily unavailable) (../lib/core/ogs-sockaddr.c:116)
+[32m11/18 18:58:04.915[0m: [[33msbi[0m] [1;31mFATAL[0m: ogs_sbi_context_parse_config: Assertion `rv == OGS_OK' failed. (../lib/sbi/context.c:676)
+[32m11/18 18:58:04.915[0m: [[33mcore[0m] [1;31mFATAL[0m: backtrace() returned 7 addresses (../lib/core/ogs-abort.c:37)
+/opt/open5gs/lib/x86_64-linux-gnu/libogssbi.so.2(ogs_sbi_context_parse_config+0x2787) [0x7e57f186b6f0]
+open5gs-smfd(+0xd46e) [0x60c7bd55d46e]
+open5gs-smfd(+0xc9a6) [0x60c7bd55c9a6]
+open5gs-smfd(+0xd220) [0x60c7bd55d220]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xea) [0x7e57f080ed0a]
+open5gs-smfd(+0xc8da) [0x60c7bd55c8da]
+/entrypoint.sh: line 43:     7 Aborted                 (core dumped) $@
+Open5GS daemon v2.6.4
+
+[32m11/18 18:59:05.411[0m: [[33mapp[0m] [1;32mINFO[0m: Configuration: '/opt/open5gs/etc/open5gs/smf.yaml' (../lib/app/ogs-init.c:126)
+[32m11/18 18:59:05.411[0m: [[33mapp[0m] [1;32mINFO[0m: File Logging: '/opt/open5gs/var/log/open5gs/smf.log' (../lib/app/ogs-init.c:129)
+[32m11/18 18:59:05.450[0m: [[33mmetrics[0m] [1;32mINFO[0m: metrics_server() [http://10.11.0.21]:9090 (../lib/metrics/prometheus/context.c:299)
+[32m11/18 18:59:05.451[0m: [[33msmf[0m] [1;36mWARNING[0m: No diameter configuration (../src/smf/fd-path.c:30)
+[32m11/18 18:59:05.451[0m: [[33mgtp[0m] [1;32mINFO[0m: gtp_server() [10.11.0.21]:2123 (../lib/gtp/path.c:30)
+[32m11/18 18:59:05.451[0m: [[33mgtp[0m] [1;32mINFO[0m: gtp_server() [10.11.0.21]:2152 (../lib/gtp/path.c:30)
+[32m11/18 18:59:05.451[0m: [[33mpfcp[0m] [1;32mINFO[0m: pfcp_server() [10.11.0.21]:8805 (../lib/pfcp/path.c:30)
+[32m11/18 18:59:05.451[0m: [[33mpfcp[0m] [1;32mINFO[0m: ogs_pfcp_connect() [10.11.0.22]:8805 (../lib/pfcp/path.c:61)
+[32m11/18 18:59:05.451[0m: [[33msbi[0m] [1;32mINFO[0m: NF Service [nsmf-pdusession] (../lib/sbi/context.c:1438)
+[32m11/18 18:59:05.452[0m: [[33msbi[0m] [1;32mINFO[0m: nghttp2_server() [http://10.11.0.21]:7777 (../lib/sbi/nghttp2-server.c:395)
+[32m11/18 18:59:05.452[0m: [[33mapp[0m] [1;32mINFO[0m: SMF initialize...done (../src/smf/app.c:31)
+[32m11/18 18:59:05.452[0m: [[33msmf[0m] [1;32mINFO[0m: PFCP associated [10.11.0.22]:8805 (../src/smf/pfcp-sm.c:186)
+[32m11/18 18:59:05.452[0m: [[33msbi[0m] [1;36mWARNING[0m: [7] Failed to connect to scp port 7777: Connection refused (../lib/sbi/client.c:626)
+[32m11/18 18:59:05.452[0m: [[33msbi[0m] [1;36mWARNING[0m: ogs_sbi_client_handler() failed [-1] (../lib/sbi/path.c:59)
+[32m11/18 18:59:16.454[0m: [[33msbi[0m] [1;36mWARNING[0m: [206ce282-e382-41f1-b500-c79c16151d43] Retry to registration with NRF (../lib/sbi/nf-sm.c:175)
+[32m11/18 18:59:16.455[0m: [[33msbi[0m] [1;32mINFO[0m: [206ce282-e382-41f1-b500-c79c16151d43] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+[32m11/18 18:59:16.456[0m: [[33msbi[0m] [1;32mINFO[0m: [26fceae8-e382-41f1-aa75-8d408c9f06ed] Subscription created until 2026-11-19T18:59:16.455942+00:00 [duration:86400,validity:86399.999494,patch:43199.999747] (../lib/sbi/nnrf-handler.c:509)
+[32m11/18 18:59:16.456[0m: [[33msbi[0m] [1;32mINFO[0m: [26fcf074-e382-41f1-aa75-8d408c9f06ed] Subscription created until 2026-11-19T18:59:16.456054+00:00 [duration:86400,validity:86399.999579,patch:43199.999789] (../lib/sbi/nnrf-handler.c:509)
+[32m11/18 18:59:16.456[0m: [[33msbi[0m] [1;32mINFO[0m: [26fcf47a-e382-41f1-aa75-8d408c9f06ed] Subscription created until 2026-11-19T18:59:16.456155+00:00 [duration:86400,validity:86399.999637,patch:43199.999818] (../lib/sbi/nnrf-handler.c:509)
+[32m11/18 19:02:23.627[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-UEs is now 1 (../src/smf/context.c:1010)
+[32m11/18 19:02:23.627[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-Sessions is now 1 (../src/smf/context.c:3051)
+[32m11/18 19:02:23.633[0m: [[33msmf[0m] [1;32mINFO[0m: UE SUPI[imsi-001010000000040] DNN[internet] IPv4[10.45.0.2] IPv6[] (../src/smf/npcf-handler.c:528)
+[32m11/18 19:02:23.634[0m: [[33mgtp[0m] [1;32mINFO[0m: gtp_connect() [10.11.0.22]:2152 (../lib/gtp/path.c:60)
+[32m11/18 19:02:32.970[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-UEs is now 2 (../src/smf/context.c:1010)
+[32m11/18 19:02:32.970[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-Sessions is now 2 (../src/smf/context.c:3051)
+[32m11/18 19:02:32.974[0m: [[33msmf[0m] [1;32mINFO[0m: UE SUPI[imsi-001010123456789] DNN[internet] IPv4[10.45.0.3] IPv6[] (../src/smf/npcf-handler.c:528)
+[32m11/18 19:02:32.975[0m: [[33msmf[0m] [1;36mWARNING[0m: Unknown PCO ID:(0xe) (../src/smf/context.c:2994)
+[32m11/18 19:08:33.905[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-UEs is now 3 (../src/smf/context.c:1010)
+[32m11/18 19:08:33.906[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-Sessions is now 3 (../src/smf/context.c:3051)
+[32m11/18 19:08:33.910[0m: [[33msmf[0m] [1;32mINFO[0m: UE SUPI[imsi-001010000000001] DNN[internet2] IPv4[10.46.0.2] IPv6[] (../src/smf/npcf-handler.c:528)
+[32m11/18 19:19:06.317[0m: [[33msmf[0m] [1;32mINFO[0m: Removed Session: UE IMSI:[imsi-001010000000001] DNN:[internet2:5] IPv4:[10.46.0.2] IPv6:[] (../src/smf/context.c:1657)
+[32m11/18 19:19:06.317[0m: [[33msmf[0m] [1;32mINFO[0m: [Removed] Number of SMF-Sessions is now 2 (../src/smf/context.c:3059)
+[32m11/18 19:19:06.317[0m: [[33msmf[0m] [1;32mINFO[0m: [Removed] Number of SMF-UEs is now 2 (../src/smf/context.c:1069)
+[32m11/18 19:19:06.318[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-UEs is now 3 (../src/smf/context.c:1010)
+[32m11/18 19:19:06.318[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-Sessions is now 3 (../src/smf/context.c:3051)
+[32m11/18 19:19:06.322[0m: [[33msmf[0m] [1;32mINFO[0m: UE SUPI[imsi-001010000000001] DNN[internet2] IPv4[10.46.0.3] IPv6[] (../src/smf/npcf-handler.c:528)
+[32m11/18 19:22:53.696[0m: [[33msmf[0m] [1;32mINFO[0m: Removed Session: UE IMSI:[imsi-001010000000001] DNN:[internet2:5] IPv4:[10.46.0.3] IPv6:[] (../src/smf/context.c:1657)
+[32m11/18 19:22:53.696[0m: [[33msmf[0m] [1;32mINFO[0m: [Removed] Number of SMF-Sessions is now 2 (../src/smf/context.c:3059)
+[32m11/18 19:22:53.696[0m: [[33msmf[0m] [1;32mINFO[0m: [Removed] Number of SMF-UEs is now 2 (../src/smf/context.c:1069)
+[32m11/18 19:22:53.696[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-UEs is now 3 (../src/smf/context.c:1010)
+[32m11/18 19:22:53.696[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-Sessions is now 3 (../src/smf/context.c:3051)
+[32m11/18 19:22:53.702[0m: [[33msmf[0m] [1;32mINFO[0m: UE SUPI[imsi-001010000000001] DNN[internet2] IPv4[10.46.0.4] IPv6[] (../src/smf/npcf-handler.c:528)
+[32m11/18 19:26:33.361[0m: [[33msmf[0m] [1;32mINFO[0m: Removed Session: UE IMSI:[imsi-001010000000001] DNN:[internet2:5] IPv4:[10.46.0.4] IPv6:[] (../src/smf/context.c:1657)
+[32m11/18 19:26:33.361[0m: [[33msmf[0m] [1;32mINFO[0m: [Removed] Number of SMF-Sessions is now 2 (../src/smf/context.c:3059)
+[32m11/18 19:26:33.361[0m: [[33msmf[0m] [1;32mINFO[0m: [Removed] Number of SMF-UEs is now 2 (../src/smf/context.c:1069)
+[32m11/18 19:26:34.075[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-UEs is now 3 (../src/smf/context.c:1010)
+[32m11/18 19:26:34.075[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-Sessions is now 3 (../src/smf/context.c:3051)
+[32m11/18 19:26:34.079[0m: [[33msmf[0m] [1;32mINFO[0m: UE SUPI[imsi-001010000000001] DNN[internet2] IPv4[10.46.0.5] IPv6[] (../src/smf/npcf-handler.c:528)
+[32m11/18 19:31:30.516[0m: [[33msmf[0m] [1;32mINFO[0m: Removed Session: UE IMSI:[imsi-001010000000001] DNN:[internet2:5] IPv4:[10.46.0.5] IPv6:[] (../src/smf/context.c:1657)
+[32m11/18 19:31:30.516[0m: [[33msmf[0m] [1;32mINFO[0m: [Removed] Number of SMF-Sessions is now 2 (../src/smf/context.c:3059)
+[32m11/18 19:31:30.516[0m: [[33msmf[0m] [1;32mINFO[0m: [Removed] Number of SMF-UEs is now 2 (../src/smf/context.c:1069)
+[32m11/18 19:31:31.395[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-UEs is now 3 (../src/smf/context.c:1010)
+[32m11/18 19:31:31.395[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-Sessions is now 3 (../src/smf/context.c:3051)
+[32m11/18 19:31:31.400[0m: [[33msmf[0m] [1;32mINFO[0m: UE SUPI[imsi-001010000000001] DNN[internet2] IPv4[10.46.0.6] IPv6[] (../src/smf/npcf-handler.c:528)
+[32m11/18 19:32:03.856[0m: [[33msmf[0m] [1;32mINFO[0m: Removed Session: UE IMSI:[imsi-001010000000040] DNN:[internet:5] IPv4:[10.45.0.2] IPv6:[] (../src/smf/context.c:1657)
+[32m11/18 19:32:03.857[0m: [[33msmf[0m] [1;32mINFO[0m: [Removed] Number of SMF-Sessions is now 2 (../src/smf/context.c:3059)
+[32m11/18 19:32:03.857[0m: [[33msmf[0m] [1;32mINFO[0m: [Removed] Number of SMF-UEs is now 2 (../src/smf/context.c:1069)
+[32m11/18 19:32:03.857[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-UEs is now 3 (../src/smf/context.c:1010)
+[32m11/18 19:32:03.857[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-Sessions is now 3 (../src/smf/context.c:3051)
+[32m11/18 19:32:03.863[0m: [[33msmf[0m] [1;32mINFO[0m: UE SUPI[imsi-001010000000040] DNN[internet] IPv4[10.45.0.4] IPv6[] (../src/smf/npcf-handler.c:528)

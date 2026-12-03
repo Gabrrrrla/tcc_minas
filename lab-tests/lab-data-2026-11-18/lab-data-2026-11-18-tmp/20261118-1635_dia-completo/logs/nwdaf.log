@@ -1,0 +1,11 @@
+[nwdaf] listening on :8080
+ * Serving Flask app 'main'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.11.0.63:8080
+[33mPress CTRL+C to quit[0m
+10.11.0.60 - - [18/Nov/2026 19:14:05] "POST /analytics HTTP/1.1" 200 -
+10.11.0.60 - - [18/Nov/2026 19:22:14] "POST /analytics HTTP/1.1" 200 -
+10.11.0.60 - - [18/Nov/2026 19:30:16] "POST /analytics HTTP/1.1" 200 -

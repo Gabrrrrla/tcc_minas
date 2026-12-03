@@ -1,0 +1,3 @@
+[32m11/18 19:08:33.905[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-UEs is now 3 (../src/smf/context.c:1010)
+[32m11/18 19:08:33.906[0m: [[33msmf[0m] [1;32mINFO[0m: [Added] Number of SMF-Sessions is now 3 (../src/smf/context.c:3051)
+[32m11/18 19:08:33.910[0m: [[33msmf[0m] [1;32mINFO[0m: UE SUPI[imsi-001010000000001] DNN[internet2] IPv4[10.46.0.2] IPv6[] (../src/smf/npcf-handler.c:528)

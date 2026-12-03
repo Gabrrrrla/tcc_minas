@@ -1,0 +1,3 @@
+[32m11/18 19:08:33.910[0m: [[33mupf[0m] [1;32mINFO[0m: [Added] Number of UPF-Sessions is now 3 (../src/upf/context.c:206)
+[32m11/18 19:08:33.910[0m: [[33mupf[0m] [1;32mINFO[0m: UE F-SEID[UP:0x61 CP:0xd94] APN[internet2] PDN-Type[1] IPv4[10.46.0.2] IPv6[] (../src/upf/context.c:483)
+[32m11/18 19:08:33.910[0m: [[33mupf[0m] [1;32mINFO[0m: UE F-SEID[UP:0x61 CP:0xd94] APN[internet2] PDN-Type[1] IPv4[10.46.0.2] IPv6[] (../src/upf/context.c:483)
